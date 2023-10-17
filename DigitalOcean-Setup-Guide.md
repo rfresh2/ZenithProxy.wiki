@@ -1,0 +1,56 @@
+[Create an account here for free $200 credit](https://m.do.co/c/3a3a226e4936)
+
+## Create a Droplet (VPS)
+![Create Droplet](https://github.com/rfresh2/ZenithProxy/assets/89827146/06c9b747-80a4-42e1-b3a5-e5eaa9cbf4c9)
+
+## Select OS and Specs
+![OS and Plan Settings](https://github.com/rfresh2/ZenithProxy/assets/89827146/b2a37404-164b-401d-b691-57dbb7765fdb)
+
+## Setup Authentication
+
+I recommend SSH keys if you are familiar with them. Otherwise, set a password.
+
+![Authentication](https://github.com/rfresh2/ZenithProxy/assets/89827146/0dd64119-3b4f-4b05-a89d-726d059a71cc)
+
+There are instructions for how to setup SSH keys if you click the "Add SSH Key" button
+
+![SSH key setup](https://github.com/rfresh2/ZenithProxy/assets/89827146/64d4ff9d-6858-4e0b-9693-5d2686215312)
+
+## Click Advanced Options
+![Click Advanced Options](https://github.com/rfresh2/ZenithProxy/assets/89827146/c15f29d4-73b5-46aa-aea7-b7328a3a0656)
+
+## Click Add Initialization Scripts
+![Click Add Initialization Scripts](https://github.com/rfresh2/ZenithProxy/assets/89827146/2edc3af4-59c5-48fa-a6b2-7111e799b4ca)
+
+## Copy Paste the Setup script
+
+Script link: https://github.com/rfresh2/ZenithProxy/blob/1.20.1/scripts/cloud-init.yaml
+
+![Copy Paste the Setup script](https://github.com/rfresh2/ZenithProxy/assets/89827146/9e557921-8061-49e6-9d0b-7ec64d2ecc4d)
+
+The setup script will automatically download the ZenithProxy launcher, and install all the required tools.
+
+## Create Droplet
+![Create droplet](https://github.com/rfresh2/ZenithProxy/assets/89827146/3daeb5c4-d3de-4a50-b9d3-c1728c8324d8)
+
+Wait about 5-10 mins for the droplet to fully setup before proceeding.
+
+## SSH to the droplet
+
+Find and copy the droplet's IP address on the DigitalOcean homepage
+
+![Droplet IP](https://github.com/rfresh2/ZenithProxy/assets/89827146/f43c5a9d-f17d-418e-a9bb-d4fa3bb7a1aa)
+
+
+I recommend using [Windows Terminal](https://apps.microsoft.com/detail/9N0DX20HK701?hl=en-us&gl=US)
+
+Open the terminal and type:
+
+`ssh root@<IP>`
+
+![SSH example](https://github.com/rfresh2/ZenithProxy/assets/89827146/09133dd4-7e9b-4be1-b1ee-8dd4dcce9cc6)
+
+
+
+
+
