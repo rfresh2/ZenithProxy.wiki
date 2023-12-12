@@ -1,4 +1,4 @@
-[Create an account here for free $200 credit](https://m.do.co/c/3a3a226e4936)
+[Create an account here ](https://m.do.co/c/f3afffef9a46)[for free $200 credit](https://m.do.co/c/3a3a226e4936)
 
 ## Create a Droplet (VPS)
 ![Create Droplet](https://github.com/rfresh2/ZenithProxy/assets/89827146/06c9b747-80a4-42e1-b3a5-e5eaa9cbf4c9)
