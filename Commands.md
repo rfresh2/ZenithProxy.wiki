@@ -29,7 +29,7 @@ Gets the current proxy status
 **Aliases:** `s`
 
 #### Usage
-  ```status ```
+  ```status```
 
   ```status modules```
 
@@ -41,7 +41,7 @@ ZenithProxy command list
 **Aliases:** `h`
 
 #### Usage
-  ```help ```
+  ```help```
 
   ```help <category>```
 
@@ -472,7 +472,7 @@ Show and interact with the player's inventory
 **Aliases:** `inv`
 
 #### Usage
-  ```inventory ```
+  ```inventory```
 
   ```inventory show```
 
