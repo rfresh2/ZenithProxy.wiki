@@ -20,10 +20,14 @@ N/A (e.g. `help`)
 
 Connect the current player to the server
 
+**Aliases:** `c`
+
 ### whitelist
 
 Manage the proxy's whitelist. Only usable by users with the account owner role.
     autoAddClient will automatically add the account logged into by ZenithProxy to the whitelist
+
+**Aliases:** `wl`
 
 #### Usage
   ```whitelist add/del <player>```
@@ -38,6 +42,8 @@ Manage the proxy's whitelist. Only usable by users with the account owner role.
 ### status
 
 Gets the current proxy status
+
+**Aliases:** `s`
 
 #### Usage
   ```status ```
@@ -69,9 +75,13 @@ Configure the Spectator feature
 
 Disconnect the current player from the server
 
+**Aliases:** `dc`
+
 ### help
 
 ZenithProxy command list
+
+**Aliases:** `h`
 
 #### Usage
   ```help ```
@@ -84,6 +94,8 @@ ZenithProxy command list
 ### update
 
 Restarts and updates the proxy software
+
+**Aliases:** `restart / shutdown / reboot`
 
 
 ## Manage Commands
@@ -175,6 +187,8 @@ Where Colors Are Used:
   * Error: Error responses, server leave, and enemies
   * In Queue: The proxy is in queue, reconnecting, or is in a transitional state
 
+
+**Aliases:** `color`
 
 #### Usage
   ```theme list```
@@ -344,6 +358,8 @@ Friends change behavior for various modules like VisualRange, KillAura, and Auto
 
 Sets whether proxy status commands should display coordinates. Only usable by account owner(s).
 
+**Aliases:** `coords`
+
 #### Usage
   ```displayCoords on/off```
 
@@ -376,6 +392,8 @@ Manages the discord bot configuration
 
 Changes the current release channel.
 
+**Aliases:** `release / releaseChannel`
+
 #### Usage
   ```channel list```
 
@@ -385,6 +403,8 @@ Changes the current release channel.
 ### database
 
 Configures what 2b2t server data is collected by the proxy. No database logs personal data.
+
+**Aliases:** `db`
 
 #### Usage
   ```database on/off```
@@ -437,6 +457,8 @@ Send notification messages when a client connects to the proxy
 
 Gets the playtime of someone on 2b2t
 
+**Aliases:** `pt`
+
 #### Usage
   ```playtime <playerName>```
 
@@ -444,6 +466,8 @@ Gets the playtime of someone on 2b2t
 ### queueStatus
 
 Prints the current 2b2t queue status
+
+**Aliases:** `queue / q`
 
 ### map
 
@@ -469,6 +493,8 @@ Generated maps cannot be larger than what chunks are currently cached in the pro
 
 Gets the first and last times a player was seen on 2b2t
 
+**Aliases:** `firstseen / lastseen`
+
 #### Usage
   ```seen <playerName>```
 
@@ -476,6 +502,8 @@ Gets the first and last times a player was seen on 2b2t
 ### inventory
 
 Show and interact with the player's inventory
+
+**Aliases:** `inv`
 
 #### Usage
   ```inventory ```
@@ -503,6 +531,8 @@ Gets the 2b2t stats of a player
 
 Displays the current server's tablist
 
+**Aliases:** `tab`
+
 ### prio
 
 Configure the mentions for 2b2t priority & priority ban updates
@@ -525,6 +555,8 @@ Raycast to the block in front of you
 ### antiAFK
 
 Configure the AntiAFK feature
+
+**Aliases:** `afk`
 
 #### Usage
   ```antiAFK on/off```
@@ -572,12 +604,16 @@ Extra chat commands
 
 Sends a message in-game.
 
+**Aliases:** `say / msg / m`
+
 ### killAura
 
 Attacks entities near the player.
 
 Custom targets list: http://gg.gg/19i5rc
 
+
+**Aliases:** `ka`
 
 #### Usage
   ```killAura on/off```
@@ -709,6 +745,8 @@ when players leave, after the set cooldown.
 To add players to the friends list see the `friends` command.
 
 
+**Aliases:** `vr`
+
 #### Usage
   ```visualRange on/off```
 
@@ -732,6 +770,8 @@ To add players to the friends list see the `friends` command.
 ### actionLimiter
 
 Limits player actions
+
+**Aliases:** `al`
 
 #### Usage
   ```actionLimiter on/off```
@@ -930,6 +970,8 @@ Global Settings:
   * CancelAutoReconnect: Cancels AutoReconnect when AutoDisconnect is triggered. If the proxy account has prio this is ignored and AutoReconnect is always cancelled
 
 
+**Aliases:** `autoLog`
+
 #### Usage
   ```autoDisconnect on/off```
 
@@ -949,6 +991,8 @@ Global Settings:
 ### spammer
 
 Spams messages
+
+**Aliases:** `spam`
 
 #### Usage
   ```spammer on/off```
@@ -1002,6 +1046,3 @@ If Queue ETA calc is disabled, connects will occur exactly at the set times inst
 ### swap
 
 Swaps the current controlling player to spectator mode.
-
-
-
