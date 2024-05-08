@@ -1,4 +1,4 @@
-# Zenith Commands Documentation
+# ZenithProxy Commands Documentation
 
 ## Command Prefixes
 
