@@ -16,23 +16,17 @@ N/A (e.g. `help`)
 
 ## Core Commands
 
+### connect
+
+Connect the current player to the server
+
+**Aliases:** `c`
+
 ### disconnect
 
 Disconnect the current player from the server
 
 **Aliases:** `dc`
-
-### status
-
-Gets the current proxy status
-
-**Aliases:** `s`
-
-#### Usage
-  ```status```
-
-  ```status modules```
-
 
 ### help
 
@@ -40,7 +34,7 @@ ZenithProxy command list
 
 **Aliases:** `h`
 
-#### Usage
+**Usage**
   ```help```
 
   ```help <category>```
@@ -48,40 +42,11 @@ ZenithProxy command list
   ```help <command>```
 
 
-### update
-
-Restarts and updates the proxy software
-
-**Aliases:** `restart` / `shutdown` / `reboot`
-
-### connect
-
-Connect the current player to the server
-
-**Aliases:** `c`
-
-### whitelist
-
-Manage the proxy's whitelist. Only usable by users with the account owner role.
-    autoAddClient will automatically add the account logged into by ZenithProxy to the whitelist
-
-**Aliases:** `wl`
-
-#### Usage
-  ```whitelist add/del <player>```
-
-  ```whitelist list```
-
-  ```whitelist clear```
-
-  ```whitelist autoAddClient on/off```
-
-
 ### spectator
 
 Configure the Spectator feature
 
-#### Usage
+**Usage**
   ```spectator on/off```
 
   ```spectator whitelist add/del <player>```
@@ -97,38 +62,96 @@ Configure the Spectator feature
   ```spectator chat on/off```
 
 
+### status
+
+Gets the current proxy status
+
+**Aliases:** `s`
+
+**Usage**
+  ```status```
+
+  ```status modules```
+
+
+### update
+
+Restarts and updates the proxy software
+
+**Aliases:** `restart` / `shutdown` / `reboot`
+
+### whitelist
+
+Manage the proxy's whitelist. Only usable by users with the account owner role.
+    autoAddClient will automatically add the account logged into by ZenithProxy to the whitelist
+
+**Aliases:** `wl`
+
+**Usage**
+  ```whitelist add/del <player>```
+
+  ```whitelist list```
+
+  ```whitelist clear```
+
+  ```whitelist autoAddClient on/off```
+
+
 
 ## Manage Commands
 
-### discord
+### auth
 
-Manages the discord bot configuration
+Configures the proxy's authentication settings.
 
-#### Usage
-  ```discord on/off```
+To switch accounts, use the `clear` command.
 
-  ```discord channel <channel ID>```
+`attempts` configures the number of login attempts before wiping the cache.
 
-  ```discord relayChannel <channel ID>```
+`alwaysRefreshOnLogin` will always refresh the token on login instead of trusting the cache. This can cause
+Microsoft to rate limit your account. Auth tokens will always refresh in the background even if this is off.
 
-  ```discord token <token>```
+`deviceCode` is the default and recommended authentication type.
+If authentication fails, try logging into the account on the vanilla MC launcher and joining a server. Then try again in Zenith.
+If this still fails, try one of the alternate auth types.
 
-  ```discord role <role ID>```
 
-  ```discord manageProfileImage on/off```
 
-  ```discord manageNickname on/off```
+**Usage**
+  ```auth clear```
 
-  ```discord manageDescription on/off```
+  ```auth attempts <int>```
 
-  ```discord showNonWhitelistIP on/off```
+  ```auth alwaysRefreshOnLogin on/off```
+
+  ```auth type <deviceCode/emailAndPassword/deviceCode2/meteor/prism>```
+
+  ```auth email <email>```
+
+  ```auth password <password>```
+
+  ```auth mention on/off```
+
+  ```auth openBrowser on/off```
+
+  ```auth maxRefreshIntervalMins <minutes>```
+
+  ```auth useClientConnectionProxy on/off```
+
+
+### autoUpdate
+
+Configures the autoupdater.
+
+**Usage**
+  ```autoUpdate on/off```
 
 
 ### chatRelay
 
 Configures the ChatRelay feature
 
-#### Usage
+**Usage**
   ```chatRelay on/off```
 
   ```chatRelay connectionMessages on/off```
@@ -150,257 +173,11 @@ Configures the ChatRelay feature
   ```chatRelay sendMessages on/off```
 
 
-### commandConfig
-
-Configures settings related to ZenithProxy commands
-
-#### Usage
-  ```commandConfig discord prefix <string>```
-
-  ```commandConfig ingame on/off```
-
-  ```commandConfig ingame slashCommands on/off```
-
-  ```commandConfig ingame slashCommands replaceServerCommands on/off```
-
-  ```commandConfig ingame prefix <string>```
-
-
-### autoUpdate
-
-Configures the autoupdater.
-
-#### Usage
-  ```autoUpdate on/off```
-
-
-### kick
-
-Kick a user from the proxy. Only usable by account owners
-
-#### Usage
-  ```kick <player>```
-
-
-### debug
-
-Debug settings for developers
-
-#### Usage
-  ```debug sync inventory```
-
-  ```debug sync chunks```
-
-  ```debug clearEffects```
-
-  ```debug packetLog on/off```
-
-  ```debug packetLog client on/off```
-
-  ```debug packetLog server on/off```
-
-  ```debug packetLog filter <string>```
-
-  ```debug sendChunksBeforePlayerSpawn on/off```
-
-  ```debug binaryNbtComponentSerializer on/off```
-
-  ```debug kickDisconnect on/off```
-
-  ```debug dc```
-
-  ```debug teleportResync on/off```
-
-
-### auth
-
-Configures the proxy's authentication settings.
-
-To switch accounts, use the `clear` command.
-
-The `attempts` setting configures the number of login attempts before a full login must be performed.
-The `alwaysRefreshOnLogin` setting will always refresh the authentication token on login instead of trusting the cache. This can cause
-Microsoft to rate limit your account if connecting frequently. Auth tokens will always refresh in the background before expiry even if this is off.
-
-`deviceCode` is the default and recommended authentication type.
-If authentication fails, try logging into the account on the vanilla MC launcher and joining a server. Then try again in Zenith.
-If this still fails, you can try one of the alternate auth types.
-
-
-
-#### Usage
-  ```auth clear```
-
-  ```auth attempts <int>```
-
-  ```auth alwaysRefreshOnLogin on/off```
-
-  ```auth type <deviceCode/emailAndPassword/deviceCode2/meteor/prism>```
-
-  ```auth email <email>```
-
-  ```auth password <password>```
-
-  ```auth mention on/off```
-
-  ```auth openBrowser on/off```
-
-  ```auth maxRefreshIntervalMins <minutes>```
-
-
-### theme
-
-Changes the color theme of alerts and messages.
-
-Use `theme list` to see available colors.
-
-Where Colors Are Used:
-  * Primary: Most embeds and command responses if not an error.
-  * Success: General "this worked" responses, server join, and friends
-  * Error: Error responses, server leave, and enemies
-  * In Queue: The proxy is in queue, reconnecting, or is in a transitional state
-
-
-**Aliases:** `color`
-
-#### Usage
-  ```theme list```
-
-  ```theme primary <color>```
-
-  ```theme success <color>```
-
-  ```theme error <color>```
-
-  ```theme inQueue <color>```
-
-
-### friend
-
-Manage the friend list.
-Friends change behavior for various modules like VisualRange, KillAura, and AutoDisconnect
-
-
-#### Usage
-  ```friend add/del <player>```
-
-  ```friend list```
-
-  ```friend clear```
-
-
-### reconnect
-
-disconnect and reconnect the proxy client
-
-### server
-
-Change the server the proxy connects to.
-
-#### Usage
-  ```server <IP>```
-
-  ```server <IP> <port>```
-
-
-### displayCoords
-
-Sets whether proxy status commands should display coordinates. Only usable by account owner(s).
-
-**Aliases:** `coords`
-
-#### Usage
-  ```displayCoords on/off```
-
-
-### serverConnection
-
-Configures the MC server hosted by Zenith and players' connections to it
-
-For Zenith -> destination MC server, use the `clientConnection` command.
-
-The `proxyIP` is the reported IP players should connect to. This is purely informational.
-
-The `bind` argument changes the port ZenithProxy listens on. The IP to connect to cannot be changed, its determined by the host machine.
-IP you can run `curl https://api.ipify.org` in a terminal.
-
-The `ping` arguments configure the server list ping response ZenithProxy sends to players.
-`onlinePlayers` = report MC profiles of players connected
-`onlinePlayerCount` = report the number of players connected
-`maxPlayers` = number of players that can connect (purely informational, does not actually limit)
-`lanBroadcast` = LAN network ping broadcast
-`log` = logs pings
-
-The `timeout` arguments configures how long until players are kicked due to read timeout (no packets received).
-Read timeouts are caused by internet connection issues. A shorter timeout can help prevent the ZenithProxy
-client from being kicked.
-
-
-#### Usage
-  ```serverConnection proxyIP <ip>```
-
-  ```serverConnection bind port <port>```
-
-  ```serverConnection ping on/off```
-
-  ```serverConnection ping onlinePlayers on/off```
-
-  ```serverConnection ping onlinePlayerCount on/off```
-
-  ```serverConnection ping maxPlayers <int>```
-
-  ```serverConnection ping lanBroadcast on/off```
-
-  ```serverConnection ping log on/off```
-
-  ```serverConnection timeout on/off```
-
-  ```serverConnection timeout <seconds>```
-
-
-### channel
-
-Changes the current release channel.
-
-**Aliases:** `release` / `releaseChannel`
-
-#### Usage
-  ```channel list```
-
-  ```channel set <platform> <minecraft version>```
-
-
-### database
-
-Configures what 2b2t server data is collected by the proxy. No database logs personal data.
-
-**Aliases:** `db`
-
-#### Usage
-  ```database on/off```
-
-  ```database queueWait on/off```
-
-  ```database queueLength on/off```
-
-  ```database publicChat on/off```
-
-  ```database joinLeave on/off```
-
-  ```database deathMessages on/off```
-
-  ```database restarts on/off```
-
-  ```database playerCount on/off```
-
-  ```database tablist on/off```
-
-
 ### clientConnection
 
 Manages the client's connection configuration
 
-#### Usage
+**Usage**
   ```clientConnection autoConnect on/off```
 
   ```clientConnection proxy on/off```
@@ -426,6 +203,227 @@ Manages the client's connection configuration
   ```clientConnection ping packetInterval <seconds>```
 
 
+### commandConfig
+
+Configures settings related to ZenithProxy commands
+
+**Usage**
+  ```commandConfig discord prefix <string>```
+
+  ```commandConfig ingame on/off```
+
+  ```commandConfig ingame slashCommands on/off```
+
+  ```commandConfig ingame slashCommands replaceServerCommands on/off```
+
+  ```commandConfig ingame prefix <string>```
+
+
+### database
+
+Configures what 2b2t server data is collected by the proxy. No database logs personal data.
+
+**Aliases:** `db`
+
+**Usage**
+  ```database on/off```
+
+  ```database queueWait on/off```
+
+  ```database queueLength on/off```
+
+  ```database publicChat on/off```
+
+  ```database joinLeave on/off```
+
+  ```database deathMessages on/off```
+
+  ```database restarts on/off```
+
+  ```database playerCount on/off```
+
+  ```database tablist on/off```
+
+
+### debug
+
+Debug settings for developers
+
+**Usage**
+  ```debug sync inventory```
+
+  ```debug sync chunks```
+
+  ```debug clearEffects```
+
+  ```debug packetLog on/off```
+
+  ```debug packetLog client on/off```
+
+  ```debug packetLog server on/off```
+
+  ```debug packetLog filter <string>```
+
+  ```debug sendChunksBeforePlayerSpawn on/off```
+
+  ```debug binaryNbtComponentSerializer on/off```
+
+  ```debug kickDisconnect on/off```
+
+  ```debug dc```
+
+  ```debug teleportResync on/off```
+
+
+### discord
+
+Manages the discord bot configuration
+
+**Usage**
+  ```discord on/off```
+
+  ```discord channel <channel ID>```
+
+  ```discord relayChannel <channel ID>```
+
+  ```discord token <token>```
+
+  ```discord role <role ID>```
+
+  ```discord manageProfileImage on/off```
+
+  ```discord manageNickname on/off```
+
+  ```discord manageDescription on/off```
+
+  ```discord showNonWhitelistIP on/off```
+
+
+### displayCoords
+
+Sets whether proxy status commands should display coordinates. Only usable by account owner(s).
+
+**Aliases:** `coords`
+
+**Usage**
+  ```displayCoords on/off```
+
+
+### friend
+
+Manage the friend list.
+Friends change behavior for various modules like VisualRange, KillAura, and AutoDisconnect
+
+
+**Usage**
+  ```friend add/del <player>```
+
+  ```friend list```
+
+  ```friend clear```
+
+
+### kick
+
+Kick a user from the proxy. Only usable by account owners
+
+**Usage**
+  ```kick <player>```
+
+
+### reconnect
+
+disconnect and reconnect the proxy client
+
+### channel
+
+Changes the current release channel.
+
+**Aliases:** `release` / `releaseChannel`
+
+**Usage**
+  ```channel list```
+
+  ```channel set <platform> <minecraft version>```
+
+
+### server
+
+Change the server the proxy connects to.
+
+**Usage**
+  ```server <IP>```
+
+  ```server <IP> <port>```
+
+
+### serverConnection
+
+Configures the MC server hosted by Zenith and players' connections to it
+
+The `proxyIP` is the IP players should connect to. This is purely informational.
+
+The `bind` argument changes the port ZenithProxy listens on..
+
+The `ping` arguments configure the server list ping response ZenithProxy sends to players.
+`onlinePlayers` = MC profiles of players
+`onlinePlayerCount` = number of players connected
+`maxPlayers` = number of players that can connect
+`lanBroadcast` = LAN server broadcast
+`log` = logs pings
+
+The `timeout` arguments configures how long until players are kicked due no packets being received.
+
+
+**Usage**
+  ```serverConnection proxyIP <ip>```
+
+  ```serverConnection bind port <port>```
+
+  ```serverConnection ping on/off```
+
+  ```serverConnection ping onlinePlayers on/off```
+
+  ```serverConnection ping onlinePlayerCount on/off```
+
+  ```serverConnection ping maxPlayers <int>```
+
+  ```serverConnection ping lanBroadcast on/off```
+
+  ```serverConnection ping log on/off```
+
+  ```serverConnection timeout on/off```
+
+  ```serverConnection timeout <seconds>```
+
+
+### theme
+
+Changes the color theme of alerts and messages.
+
+Use `theme list` to see available colors.
+
+Where Colors Are Used:
+  * Primary: Most embeds and command responses if not an error.
+  * Success: General "this worked" responses, server join, and friends
+  * Error: Error responses, server leave, and enemies
+  * In Queue: The proxy is in queue, reconnecting, or is in a transitional state
+
+
+**Aliases:** `color`
+
+**Usage**
+  ```theme list```
+
+  ```theme primary <color>```
+
+  ```theme success <color>```
+
+  ```theme error <color>```
+
+  ```theme inQueue <color>```
+
+
 ### transfer
 
 Transfers connected players to a destination MC server
@@ -433,45 +431,13 @@ Transfers connected players to a destination MC server
 
 ## Info Commands
 
-### map
-
-Generate and render map images.
-Map ID's to render must be cached during the current session
-Generated maps can optionally be aligned to the vanilla map grid, or generated with a custom view distance.
-Generated maps cannot be larger than what chunks are currently cached in the proxy
-
-
-#### Usage
-  ```map render <mapId>```
-
-  ```map render all```
-
-  ```map generate```
-
-  ```map generate align```
-
-  ```map generate <viewDistance>```
-
-
-### queueWarning
-
-Configure warning messages for when 2b2t queue positions are reached
-
-#### Usage
-  ```queueWarning on/off```
-
-  ```queueWarning position <integer>```
-
-  ```queueWarning mention on/off```
-
-
 ### inventory
 
 Show and interact with the player's inventory
 
 **Aliases:** `inv`
 
-#### Usage
+**Usage**
   ```inventory```
 
   ```inventory show```
@@ -485,28 +451,24 @@ Show and interact with the player's inventory
   ```inventory drop stack <slot>```
 
 
-### raycast
+### map
 
-Raycast to the block in front of you
-
-### prio
-
-Configure the mentions for 2b2t priority & priority ban updates
-
-#### Usage
-  ```prio mentions on/off```
-
-  ```prio banMentions on/off```
-
-  ```prio check```
+Generate and render map images.
+Map ID's to render must be cached during the current session
+Generated maps can optionally be aligned to the vanilla map grid, or generated with a custom view distance.
+Generated maps cannot be larger than what chunks are currently cached in the proxy
 
 
-### stats
+**Usage**
+  ```map render <mapId>```
 
-Gets the 2b2t stats of a player
+  ```map render all```
 
-#### Usage
-  ```stats <playerName>```
+  ```map generate```
+
+  ```map generate align```
+
+  ```map generate <viewDistance>```
 
 
 ### playtime
@@ -515,31 +477,27 @@ Gets the playtime of someone on 2b2t
 
 **Aliases:** `pt`
 
-#### Usage
+**Usage**
   ```playtime <playerName>```
 
 
-### tablist
+### prio
 
-Displays the current server's tablist
+Configure the mentions for 2b2t priority & priority ban updates
 
-**Aliases:** `tab`
+**Usage**
+  ```prio mentions on/off```
 
-### seen
+  ```prio banMentions on/off```
 
-Gets the first and last times a player was seen on 2b2t
-
-**Aliases:** `firstseen` / `lastseen`
-
-#### Usage
-  ```seen <playerName>```
+  ```prio check```
 
 
 ### clientConnectionMessages
 
 Send notification messages when a client connects to the proxy
 
-#### Usage
+**Usage**
   ```clientConnectionMessages on/off```
 
 
@@ -548,6 +506,46 @@ Send notification messages when a client connects to the proxy
 Prints the current 2b2t queue status
 
 **Aliases:** `queue` / `q`
+
+### queueWarning
+
+Configure warning messages for when 2b2t queue positions are reached
+
+**Usage**
+  ```queueWarning on/off```
+
+  ```queueWarning position <integer>```
+
+  ```queueWarning mention on/off```
+
+
+### raycast
+
+Raycast to the block in front of you
+
+### seen
+
+Gets the first and last times a player was seen on 2b2t
+
+**Aliases:** `firstseen` / `lastseen`
+
+**Usage**
+  ```seen <playerName>```
+
+
+### stats
+
+Gets the 2b2t stats of a player
+
+**Usage**
+  ```stats <playerName>```
+
+
+### tablist
+
+Displays the current server's tablist
+
+**Aliases:** `tab`
 
 
 ## Module Commands
@@ -558,7 +556,7 @@ Limits player actions
 
 **Aliases:** `al`
 
-#### Usage
+**Usage**
   ```actionLimiter on/off```
 
   ```actionLimiter allowMovement on/off```
@@ -584,44 +582,31 @@ Limits player actions
   ```actionLimiter allowChat on/off```
 
 
-### stalk
+### activeHours
 
-Configures the stalk module which sends discord mentions when a player connects
+Set active hours for the proxy to automatically be logged in at.
 
-#### Usage
-  ```stalk on/off```
+By default, 2b2t's queue wait ETA is used to determine when to log in.
+The connect will occur when the current time plus the ETA is equal to a time set.
 
-  ```stalk list```
+If Queue ETA calc is disabled, connects will occur exactly at the set times instead.
 
-  ```stalk add/del <player>```
+ Time zone Ids ("TZ identifier" column): https://w.wiki/8Yif"
+ Time format: XX:XX, e.g.: 1:42, 14:42, 14:01
 
 
-### spammer
+**Usage**
+  ```activeHours on/off```
 
-Spams messages
+  ```activeHours timezone <timezone ID>```
 
-**Aliases:** `spam`
+  ```activeHours add/del <time>```
 
-#### Usage
-  ```spammer on/off```
+  ```activeHours status```
 
-  ```spammer whisper on/off```
+  ```activeHours forceReconnect on/off```
 
-  ```spammer delayTicks <int>```
-
-  ```spammer randomOrder on/off```
-
-  ```spammer appendRandom on/off```
-
-  ```spammer list```
-
-  ```spammer clear```
-
-  ```spammer add <message>```
-
-  ```spammer addAt <index> <message>```
-
-  ```spammer del <index>```
+  ```activeHours queueEtaCalc on/off```
 
 
 ### antiAFK
@@ -630,7 +615,7 @@ Configure the AntiAFK feature
 
 **Aliases:** `afk`
 
-#### Usage
+**Usage**
   ```antiAFK on/off```
 
   ```antiAFK rotate on/off```
@@ -651,45 +636,134 @@ Configure the AntiAFK feature
 
   ```antiAFK jump on/off```
 
+  ```antiAFK jump onlyInWater on/off```
+
   ```antiAFK jump delay <int>```
 
   ```antiAFK sneak on/off```
 
 
-### ignore
+### antiKick
 
-Ignores a player
-
-#### Usage
-  ```ignore add/del <player>```
-
-  ```ignore list```
-
-  ```ignore clear```
+AntiKick automatically kicks players controlling the proxy client if they are inactive for a set amount of time.
+Inactivity is defined as not moving, fishing, or swinging - which are what prevents 2b2t from kicking players.
 
 
-### switch
+**Usage**
+  ```antiKick on/off```
 
-Switch the connected player to an alternate MC server.
+  ```antiKick playerInactivityKickMins <minutes>```
 
-Can be used to switch between multiple ZenithProxy instances quickly.
-
-Servers being switched to must have transfers enabled and be on an MC version >=1.20.6
+  ```antiKick minWalkDistance <blocks>```
 
 
-#### Usage
-  ```switch register <name> <address> <port>```
+### antiLeak
 
-  ```switch list```
+Configures the AntiLeak module. Cancels chat packets that could leak your coordinates.
+i.e. due to inputting incorrect baritone commands, sharing waypoints, etc.
 
-  ```switch <name>```
+rangeCheck -> only cancels if the numbers in the chat message are within a range of your current coordinates.
+rangeFactor -> How near the coordinates in your chat have to be to actual coords to be cancelled.
+
+Equation: `actualCoord / rangeFactor < chatCoord < actualCoord * rangeFactor`
+Example: If your coordinates are [500, 800], rangeFactor=10 will cancel if the chat contains a number between 50-5000 or 80-8000.
+
+
+**Usage**
+  ```antiLeak on/off```
+
+  ```antiLeak rangeCheck on/off```
+
+  ```antiLeak rangeFactor <number>```
+
+
+### autoArmor
+
+Automatically equips the best armor in your inventory.
+
+**Usage**
+  ```autoArmor on/off```
+
+
+### autoDisconnect
+
+Configures the AutoDisconnect module.
+Modes:
+
+  * Health: Disconnects when health is below a set threshold
+  * Thunder: Disconnects during thunderstorms (i.e. avoid lightning burning down bases)
+  * Unknown Player: Disconnects when a player not on the friends list, whitelist, or spectator whitelist is in visual range
+Multiple modes can be enabled, they are non-exclusive
+
+Global Settings:
+  * WhilePlayerConnected: If AutoDisconnect should disconnect while a player is controlling the proxy account
+  * AutoClientDisconnect: Disconnects when the controlling player disconnects
+  * CancelAutoReconnect: Cancels AutoReconnect when AutoDisconnect is triggered. If the proxy account has prio this is ignored and AutoReconnect is always cancelled
+
+
+**Aliases:** `autoLog`
+
+**Usage**
+  ```autoDisconnect on/off```
+
+  ```autoDisconnect health <integer>```
+
+  ```autoDisconnect thunder on/off```
+
+  ```autoDisconnect unknownPlayer on/off```
+
+  ```autoDisconnect whilePlayerConnected on/off```
+
+  ```autoDisconnect autoClientDisconnect on/off```
+
+  ```autoDisconnect cancelAutoReconnect on/off```
+
+
+### autoEat
+
+Configures the AutoEat feature
+
+**Usage**
+  ```autoEat on/off```
+
+  ```autoEat health <int>```
+
+  ```autoEat hunger <int>```
+
+  ```autoEat warning on/off```
+
+
+### autoFish
+
+Configures the AutoFish module
+
+**Usage**
+  ```autoFish on/off```
+
+  ```autoFish castDelay <ticks>```
+
+  ```autoFish rotation <yaw> <pitch>```
+
+  ```autoFish rotation sync```
+
+
+### autoReconnect
+
+Configure the AutoReconnect feature
+
+**Usage**
+  ```autoReconnect on/off```
+
+  ```autoReconnect delay <seconds>```
+
+  ```autoReconnect maxAttempts <number>```
 
 
 ### autoReply
 
 Configure the AutoReply feature
 
-#### Usage
+**Usage**
   ```autoReply on/off```
 
   ```autoReply cooldown <seconds>```
@@ -697,41 +771,84 @@ Configure the AutoReply feature
   ```autoReply message <message>```
 
 
-### visualRange
+### autoRespawn
 
-Configure the VisualRange notification feature.
+Automatically respawn the player after dying.
 
-Alerts are sent both in the terminal and in discord, with optional discord mentions.
+**Usage**
+  ```autoRespawn on/off```
 
-`replayRecording` settings will start recording when players enter your visual range and stop
-when players leave, after the set cooldown.
-
-`enemy` mode will only record players who are not on your friends list.
-`all` mode will record all players, regardless of being on the friends list.
-
-To add players to the friends list see the `friends` command.
+  ```autoRespawn delay <milliseconds>```
 
 
-**Aliases:** `vr`
+### autoTotem
 
-#### Usage
-  ```visualRange on/off```
+Automatically equips totems in the offhand
 
-  ```visualRange enter on/off```
+**Usage**
+  ```autoTotem on/off```
 
-  ```visualRange enter mention on/off```
+  ```autoTotem health <int>```
 
-  ```visualRange leave on/off```
+  ```autoTotem popAlert on/off```
 
-  ```visualRange logout on/off```
+  ```autoTotem popAlert mention on/off```
 
-  ```visualRange ignoreFriends on/off```
+  ```autoTotem noTotemsAlert on/off```
 
-  ```visualRange replayRecording on/off```
+  ```autoTotem noTotemsAlert mention on/off```
 
-  ```visualRange replayRecording mode <enemy/all>```
 
-  ```visualRange replayRecording cooldown <minutes>```
+### chatHistory
+
+Caches and sends recent chat history to players and spectators who connect to the proxy.
+Includes whispers, chat, and system messages.
+
+
+**Usage**
+  ```chatHistory on/off```
+
+  ```chatHistory seconds <seconds>```
+
+  ```chatHistory maxCount <maxCount>```
+
+  ```chatHistory spectators on/off```
+
+
+### esp
+
+Manages the entity ESP module
+
+**Usage**
+  ```esp on/off```
+
+
+### extraChat
+
+Extra chat commands
+
+**Usage**
+  ```extraChat hideChat on/off```
+
+  ```extraChat hideWhispers on/off```
+
+  ```extraChat hideDeathMessages on/off```
+
+  ```extraChat showConnectionMessages on/off```
+
+  ```extraChat logChatMessages on/off```
+
+
+### ignore
+
+Ignores a player
+
+**Usage**
+  ```ignore add/del <player>```
+
+  ```ignore list```
+
+  ```ignore clear```
 
 
 ### killAura
@@ -743,7 +860,7 @@ Custom targets list: http://gg.gg/19i5rc
 
 **Aliases:** `ka`
 
-#### Usage
+**Usage**
   ```killAura on/off```
 
   ```killAura attackDelay <ticks>```
@@ -767,197 +884,6 @@ Custom targets list: http://gg.gg/19i5rc
   ```killAura range <number>```
 
 
-### autoFish
-
-Configures the AutoFish module
-
-#### Usage
-  ```autoFish on/off```
-
-  ```autoFish castDelay <ticks>```
-
-  ```autoFish rotation <yaw> <pitch>```
-
-  ```autoFish rotation sync```
-
-
-### autoEat
-
-Configures the AutoEat feature
-
-#### Usage
-  ```autoEat on/off```
-
-  ```autoEat health <int>```
-
-  ```autoEat hunger <int>```
-
-  ```autoEat warning on/off```
-
-
-### autoTotem
-
-Automatically equips totems in the offhand
-
-#### Usage
-  ```autoTotem on/off```
-
-  ```autoTotem health <int>```
-
-  ```autoTotem popAlert on/off```
-
-  ```autoTotem popAlert mention on/off```
-
-  ```autoTotem noTotemsAlert on/off```
-
-  ```autoTotem noTotemsAlert mention on/off```
-
-
-### via
-
-Configure the integrated ViaVersion module.
-
-`zenithToServer` -> ZenithProxy connecting to the MC server
-`playerToZenith` -> players connecting to ZenithProxy
-
-
-#### Usage
-  ```via zenithToServer on/off```
-
-  ```via zenithToServer autoConfig on/off```
-
-  ```via zenithToServer version <MC version>```
-
-  ```via playerToZenith on/off```
-
-
-### sendMessage
-
-Sends a message in-game.
-
-**Aliases:** `say` / `msg` / `m`
-
-### antiKick
-
-AntiKick automatically kicks players controlling the proxy client if they are inactive for a set amount of time.
-Inactivity is defined as not moving, fishing, or swinging - which are what prevents 2b2t from kicking players.
-
-
-#### Usage
-  ```antiKick on/off```
-
-  ```antiKick playerInactivityKickMins <minutes>```
-
-  ```antiKick minWalkDistance <blocks>```
-
-
-### autoDisconnect
-
-Configures the AutoDisconnect module.
-Modes:
-
-  * Health: Disconnects when health is below a set threshold
-  * Thunder: Disconnects during thunderstorms (i.e. avoid lightning burning down bases)
-  * Unknown Player: Disconnects when a player not on the friends list, whitelist, or spectator whitelist is in visual range
-Multiple modes can be enabled, they are non-exclusive
-
-Global Settings:
-  * WhilePlayerConnected: If AutoDisconnect should disconnect while a player is controlling the proxy account
-  * AutoClientDisconnect: Disconnects when the controlling player disconnects
-  * CancelAutoReconnect: Cancels AutoReconnect when AutoDisconnect is triggered. If the proxy account has prio this is ignored and AutoReconnect is always cancelled
-
-
-**Aliases:** `autoLog`
-
-#### Usage
-  ```autoDisconnect on/off```
-
-  ```autoDisconnect health <integer>```
-
-  ```autoDisconnect thunder on/off```
-
-  ```autoDisconnect unknownPlayer on/off```
-
-  ```autoDisconnect whilePlayerConnected on/off```
-
-  ```autoDisconnect autoClientDisconnect on/off```
-
-  ```autoDisconnect cancelAutoReconnect on/off```
-
-
-### autoRespawn
-
-Automatically respawn the player after dying.
-
-#### Usage
-  ```autoRespawn on/off```
-
-  ```autoRespawn delay <milliseconds>```
-
-
-### autoReconnect
-
-Configure the AutoReconnect feature
-
-#### Usage
-  ```autoReconnect on/off```
-
-  ```autoReconnect delay <seconds>```
-
-  ```autoReconnect maxAttempts <number>```
-
-
-### extraChat
-
-Extra chat commands
-
-#### Usage
-  ```extraChat hideChat on/off```
-
-  ```extraChat hideWhispers on/off```
-
-  ```extraChat hideDeathMessages on/off```
-
-  ```extraChat showConnectionMessages on/off```
-
-  ```extraChat logChatMessages on/off```
-
-
-### activeHours
-
-Set active hours for the proxy to automatically be logged in at.
-
-By default, 2b2t's queue wait ETA is used to determine when to log in.
-The connect will occur when the current time plus the ETA is equal to a time set.
-
-If Queue ETA calc is disabled, connects will occur exactly at the set times instead.
-
- Time zone Ids ("TZ identifier" column): https://w.wiki/8Yif"
- Time format: XX:XX, e.g.: 1:42, 14:42, 14:01
-
-
-#### Usage
-  ```activeHours on/off```
-
-  ```activeHours timezone <timezone ID>```
-
-  ```activeHours add/del <time>```
-
-  ```activeHours status```
-
-  ```activeHours forceReconnect on/off```
-
-  ```activeHours queueEtaCalc on/off```
-
-
-### autoArmor
-
-Automatically equips the best armor in your inventory.
-
-#### Usage
-  ```autoArmor on/off```
-
-
 ### replay
 
 Captures a ReplayMod recording.
@@ -971,7 +897,7 @@ A `maxRecordingTime` of 0 means there is no limit, however, recording are always
 Additional recording modes can be configured in the `visualRange` command.
 
 
-#### Usage
+**Usage**
   ```replay start```
 
   ```replay stop```
@@ -983,20 +909,59 @@ Additional recording modes can be configured in the `visualRange` command.
   ```replay autoRecordMode <off/proxyConnected/playerConnected>```
 
 
-### chatHistory
+### respawn
 
-Caches and sends recent chat history to players and spectators who connect to the proxy.
-Includes whispers, chat, and system messages.
+Performs a player respawn
+
+### sendMessage
+
+Sends a message in-game.
+
+**Aliases:** `say` / `msg` / `m`
+
+### switch
+
+Switch the connected player to an alternate MC server.
+
+Can be used to switch between multiple ZenithProxy instances quickly.
+
+Servers being switched to must have transfers enabled and be on an MC version >=1.20.6
 
 
-#### Usage
-  ```chatHistory on/off```
+**Usage**
+  ```switch register <name> <address> <port>```
 
-  ```chatHistory seconds <seconds>```
+  ```switch list```
 
-  ```chatHistory maxCount <maxCount>```
+  ```switch <name>```
 
-  ```chatHistory spectators on/off```
+
+### spammer
+
+Spams messages
+
+**Aliases:** `spam`
+
+**Usage**
+  ```spammer on/off```
+
+  ```spammer whisper on/off```
+
+  ```spammer delayTicks <int>```
+
+  ```spammer randomOrder on/off```
+
+  ```spammer appendRandom on/off```
+
+  ```spammer list```
+
+  ```spammer clear```
+
+  ```spammer add <message>```
+
+  ```spammer addAt <index> <message>```
+
+  ```spammer del <index>```
 
 
 ### swap
@@ -1004,19 +969,11 @@ Includes whispers, chat, and system messages.
 Swaps the current controlling player to spectator mode.
 
 
-### esp
-
-Manages the entity ESP module
-
-#### Usage
-  ```esp on/off```
-
-
 ### spook
 
 Automatically spooks nearby players
 
-#### Usage
+**Usage**
   ```spook on/off```
 
   ```spook delay <ticks>```
@@ -1024,25 +981,68 @@ Automatically spooks nearby players
   ```spook mode <visualRange/nearest>```
 
 
-### respawn
+### stalk
 
-Performs a player respawn
+Configures the stalk module which sends discord mentions when a player connects
 
-### antiLeak
+**Usage**
+  ```stalk on/off```
 
-Configures the AntiLeak module. Cancels chat packets that could leak your coordinates.
-i.e. due to inputting incorrect baritone commands, sharing waypoints, etc.
+  ```stalk list```
 
-rangeCheck -> only cancels if the numbers in the chat message are within a range of your current coordinates.
-rangeFactor -> How near the coordinates in your chat have to be to actual coords to be cancelled.
-
-Equation: `actualCoord / rangeFactor < chatCoord < actualCoord * rangeFactor`
-Example: If your coordinates are [500, 800], rangeFactor=10 will cancel if the chat contains a number between 50-5000 or 80-8000.
+  ```stalk add/del <player>```
 
 
-#### Usage
-  ```antiLeak on/off```
+### via
 
-  ```antiLeak rangeCheck on/off```
+Configure the integrated ViaVersion module.
 
-  ```antiLeak rangeFactor <number>```
+`zenithToServer` -> ZenithProxy connecting to the MC server
+`playerToZenith` -> players connecting to ZenithProxy
+
+
+**Usage**
+  ```via zenithToServer on/off```
+
+  ```via zenithToServer autoConfig on/off```
+
+  ```via zenithToServer version <MC version>```
+
+  ```via playerToZenith on/off```
+
+
+### visualRange
+
+Configure the VisualRange notification feature.
+
+Alerts are sent both in the terminal and in discord, with optional discord mentions.
+
+`replayRecording` settings will start recording when players enter your visual range and stop
+when players leave, after the set cooldown.
+
+`enemy` mode will only record players who are not on your friends list.
+`all` mode will record all players, regardless of being on the friends list.
+
+To add players to the friends list see the `friends` command.
+
+
+**Aliases:** `vr`
+
+**Usage**
+  ```visualRange on/off```
+
+  ```visualRange enter on/off```
+
+  ```visualRange enter mention on/off```
+
+  ```visualRange leave on/off```
+
+  ```visualRange logout on/off```
+
+  ```visualRange ignoreFriends on/off```
+
+  ```visualRange replayRecording on/off```
+
+  ```visualRange replayRecording mode <enemy/all>```
+
+  ```visualRange replayRecording cooldown <minutes>```
