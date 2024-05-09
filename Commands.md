@@ -86,6 +86,7 @@ Restarts and updates the proxy software
 ### whitelist
 
 Manage the proxy's whitelist. Only usable by users with the account owner role.
+
     autoAddClient will automatically add the account logged into by ZenithProxy to the whitelist
 
 **Aliases:** `wl`
@@ -108,18 +109,27 @@ Manage the proxy's whitelist. Only usable by users with the account owner role.
 
 Configures the proxy's authentication settings.
 
+
+
 To switch accounts, use the `clear` command.
+
+
 
 `attempts` configures the number of login attempts before wiping the cache.
 
+
+
 `alwaysRefreshOnLogin` will always refresh the token on login instead of trusting the cache. This can cause
+
 Microsoft to rate limit your account. Auth tokens will always refresh in the background even if this is off.
 
+
+
 `deviceCode` is the default and recommended authentication type.
+
 If authentication fails, try logging into the account on the vanilla MC launcher and joining a server. Then try again in Zenith.
+
 If this still fails, try one of the alternate auth types.
-
-
 
 **Usage**
 
@@ -325,8 +335,8 @@ Sets whether proxy status commands should display coordinates. Only usable by ac
 ### friend
 
 Manage the friend list.
-Friends change behavior for various modules like VisualRange, KillAura, and AutoDisconnect
 
+Friends change behavior for various modules like VisualRange, KillAura, and AutoDisconnect
 
 **Usage**
 
@@ -378,19 +388,31 @@ Change the server the proxy connects to.
 
 Configures the MC server hosted by Zenith and players' connections to it
 
+
+
 The `proxyIP` is the IP players should connect to. This is purely informational.
+
+
 
 The `bind` argument changes the port ZenithProxy listens on..
 
+
+
 The `ping` arguments configure the server list ping response ZenithProxy sends to players.
+
 `onlinePlayers` = MC profiles of players
+
 `onlinePlayerCount` = number of players connected
+
 `maxPlayers` = number of players that can connect
+
 `lanBroadcast` = LAN server broadcast
+
 `log` = logs pings
 
-The `timeout` arguments configures how long until players are kicked due no packets being received.
 
+
+The `timeout` arguments configures how long until players are kicked due no packets being received.
 
 **Usage**
 
@@ -419,14 +441,21 @@ The `timeout` arguments configures how long until players are kicked due no pack
 
 Changes the color theme of alerts and messages.
 
+
+
 Use `theme list` to see available colors.
 
-Where Colors Are Used:
-  * Primary: Most embeds and command responses if not an error.
-  * Success: General "this worked" responses, server join, and friends
-  * Error: Error responses, server leave, and enemies
-  * In Queue: The proxy is in queue, reconnecting, or is in a transitional state
 
+
+Where Colors Are Used:
+
+  * Primary: Most embeds and command responses if not an error.
+
+  * Success: General "this worked" responses, server join, and friends
+
+  * Error: Error responses, server leave, and enemies
+
+  * In Queue: The proxy is in queue, reconnecting, or is in a transitional state
 
 **Aliases:** `color`
 
@@ -474,10 +503,12 @@ Show and interact with the player's inventory
 ### map
 
 Generate and render map images.
-Map ID's to render must be cached during the current session
-Generated maps can optionally be aligned to the vanilla map grid, or generated with a custom view distance.
-Generated maps cannot be larger than what chunks are currently cached in the proxy
 
+Map ID's to render must be cached during the current session
+
+Generated maps can optionally be aligned to the vanilla map grid, or generated with a custom view distance.
+
+Generated maps cannot be larger than what chunks are currently cached in the proxy
 
 **Usage**
 
@@ -614,14 +645,21 @@ Limits player actions
 
 Set active hours for the proxy to automatically be logged in at.
 
+
+
 By default, 2b2t's queue wait ETA is used to determine when to log in.
+
 The connect will occur when the current time plus the ETA is equal to a time set.
+
+
 
 If Queue ETA calc is disabled, connects will occur exactly at the set times instead.
 
- Time zone Ids ("TZ identifier" column): https://w.wiki/8Yif"
- Time format: XX:XX, e.g.: 1:42, 14:42, 14:01
 
+
+ Time zone Ids ("TZ identifier" column): https://w.wiki/8Yif"
+
+ Time format: XX:XX, e.g.: 1:42, 14:42, 14:01
 
 **Usage**
 
@@ -676,8 +714,8 @@ Configure the AntiAFK feature
 ### antiKick
 
 AntiKick automatically kicks players controlling the proxy client if they are inactive for a set amount of time.
-Inactivity is defined as not moving, fishing, or swinging - which are what prevents 2b2t from kicking players.
 
+Inactivity is defined as not moving, fishing, or swinging - which are what prevents 2b2t from kicking players.
 
 **Usage**
 
@@ -691,14 +729,20 @@ Inactivity is defined as not moving, fishing, or swinging - which are what preve
 ### antiLeak
 
 Configures the AntiLeak module. Cancels chat packets that could leak your coordinates.
+
 i.e. due to inputting incorrect baritone commands, sharing waypoints, etc.
 
+
+
 rangeCheck -> only cancels if the numbers in the chat message are within a range of your current coordinates.
+
 rangeFactor -> How near the coordinates in your chat have to be to actual coords to be cancelled.
 
-Equation: `actualCoord / rangeFactor < chatCoord < actualCoord * rangeFactor`
-Example: If your coordinates are [500, 800], rangeFactor=10 will cancel if the chat contains a number between 50-5000 or 80-8000.
 
+
+Equation: `actualCoord / rangeFactor < chatCoord < actualCoord * rangeFactor`
+
+Example: If your coordinates are [500, 800], rangeFactor=10 will cancel if the chat contains a number between 50-5000 or 80-8000.
 
 **Usage**
 
@@ -721,18 +765,28 @@ Automatically equips the best armor in your inventory.
 ### autoDisconnect
 
 Configures the AutoDisconnect module.
+
 Modes:
 
+
+
   * Health: Disconnects when health is below a set threshold
+
   * Thunder: Disconnects during thunderstorms (i.e. avoid lightning burning down bases)
+
   * Unknown Player: Disconnects when a player not on the friends list, whitelist, or spectator whitelist is in visual range
+
 Multiple modes can be enabled, they are non-exclusive
 
-Global Settings:
-  * WhilePlayerConnected: If AutoDisconnect should disconnect while a player is controlling the proxy account
-  * AutoClientDisconnect: Disconnects when the controlling player disconnects
-  * CancelAutoReconnect: Cancels AutoReconnect when AutoDisconnect is triggered. If the proxy account has prio this is ignored and AutoReconnect is always cancelled
 
+
+Global Settings:
+
+  * WhilePlayerConnected: If AutoDisconnect should disconnect while a player is controlling the proxy account
+
+  * AutoClientDisconnect: Disconnects when the controlling player disconnects
+
+  * CancelAutoReconnect: Cancels AutoReconnect when AutoDisconnect is triggered. If the proxy account has prio this is ignored and AutoReconnect is always cancelled
 
 **Aliases:** `autoLog`
 
@@ -842,8 +896,8 @@ Automatically equips totems in the offhand
 ### chatHistory
 
 Caches and sends recent chat history to players and spectators who connect to the proxy.
-Includes whispers, chat, and system messages.
 
+Includes whispers, chat, and system messages.
 
 **Usage**
 
@@ -899,8 +953,9 @@ Ignores a player
 
 Attacks entities near the player.
 
-Custom targets list: http://gg.gg/19i5rc
 
+
+Custom targets list: http://gg.gg/19i5rc
 
 **Aliases:** `ka`
 
@@ -933,14 +988,21 @@ Custom targets list: http://gg.gg/19i5rc
 
 Captures a ReplayMod recording.
 
+
+
 Replays can optionally be uploaded to discord if they are under the discord message size limit.
+
+
 
 A `maxRecordingTime` of 0 means there is no limit, however, recording are always stopped on disconnects.
 
+
+
 `autoStart` will automatically start a new recording when the proxy connects.
 
-Additional recording modes can be configured in the `visualRange` command.
 
+
+Additional recording modes can be configured in the `visualRange` command.
 
 **Usage**
 
@@ -969,10 +1031,13 @@ Sends a message in-game.
 
 Switch the connected player to an alternate MC server.
 
+
+
 Can be used to switch between multiple ZenithProxy instances quickly.
 
-Servers being switched to must have transfers enabled and be on an MC version >=1.20.6
 
+
+Servers being switched to must have transfers enabled and be on an MC version >=1.20.6
 
 **Usage**
 
@@ -1016,7 +1081,6 @@ Spams messages
 
 Swaps the current controlling player to spectator mode.
 
-
 ### spook
 
 Automatically spooks nearby players
@@ -1047,9 +1111,11 @@ Configures the stalk module which sends discord mentions when a player connects
 
 Configure the integrated ViaVersion module.
 
-`zenithToServer` -> ZenithProxy connecting to the MC server
-`playerToZenith` -> players connecting to ZenithProxy
 
+
+`zenithToServer` -> ZenithProxy connecting to the MC server
+
+`playerToZenith` -> players connecting to ZenithProxy
 
 **Usage**
 
@@ -1066,16 +1132,25 @@ Configure the integrated ViaVersion module.
 
 Configure the VisualRange notification feature.
 
+
+
 Alerts are sent both in the terminal and in discord, with optional discord mentions.
 
+
+
 `replayRecording` settings will start recording when players enter your visual range and stop
+
 when players leave, after the set cooldown.
 
+
+
 `enemy` mode will only record players who are not on your friends list.
+
 `all` mode will record all players, regardless of being on the friends list.
 
-To add players to the friends list see the `friends` command.
 
+
+To add players to the friends list see the `friends` command.
 
 **Aliases:** `vr`
 
