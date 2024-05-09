@@ -35,6 +35,7 @@ ZenithProxy command list
 **Aliases:** `h`
 
 **Usage**
+
   ```help```
 
   ```help <category>```
@@ -47,6 +48,7 @@ ZenithProxy command list
 Configure the Spectator feature
 
 **Usage**
+
   ```spectator on/off```
 
   ```spectator whitelist add/del <player>```
@@ -69,6 +71,7 @@ Gets the current proxy status
 **Aliases:** `s`
 
 **Usage**
+
   ```status```
 
   ```status modules```
@@ -88,6 +91,7 @@ Manage the proxy's whitelist. Only usable by users with the account owner role.
 **Aliases:** `wl`
 
 **Usage**
+
   ```whitelist add/del <player>```
 
   ```whitelist list```
@@ -118,6 +122,7 @@ If this still fails, try one of the alternate auth types.
 
 
 **Usage**
+
   ```auth clear```
 
   ```auth attempts <int>```
@@ -144,6 +149,7 @@ If this still fails, try one of the alternate auth types.
 Configures the autoupdater.
 
 **Usage**
+
   ```autoUpdate on/off```
 
 
@@ -152,6 +158,7 @@ Configures the autoupdater.
 Configures the ChatRelay feature
 
 **Usage**
+
   ```chatRelay on/off```
 
   ```chatRelay connectionMessages on/off```
@@ -178,6 +185,7 @@ Configures the ChatRelay feature
 Manages the client's connection configuration
 
 **Usage**
+
   ```clientConnection autoConnect on/off```
 
   ```clientConnection proxy on/off```
@@ -208,6 +216,7 @@ Manages the client's connection configuration
 Configures settings related to ZenithProxy commands
 
 **Usage**
+
   ```commandConfig discord prefix <string>```
 
   ```commandConfig ingame on/off```
@@ -226,6 +235,7 @@ Configures what 2b2t server data is collected by the proxy. No database logs per
 **Aliases:** `db`
 
 **Usage**
+
   ```database on/off```
 
   ```database queueWait on/off```
@@ -250,6 +260,7 @@ Configures what 2b2t server data is collected by the proxy. No database logs per
 Debug settings for developers
 
 **Usage**
+
   ```debug sync inventory```
 
   ```debug sync chunks```
@@ -280,6 +291,7 @@ Debug settings for developers
 Manages the discord bot configuration
 
 **Usage**
+
   ```discord on/off```
 
   ```discord channel <channel ID>```
@@ -306,6 +318,7 @@ Sets whether proxy status commands should display coordinates. Only usable by ac
 **Aliases:** `coords`
 
 **Usage**
+
   ```displayCoords on/off```
 
 
@@ -316,6 +329,7 @@ Friends change behavior for various modules like VisualRange, KillAura, and Auto
 
 
 **Usage**
+
   ```friend add/del <player>```
 
   ```friend list```
@@ -328,6 +342,7 @@ Friends change behavior for various modules like VisualRange, KillAura, and Auto
 Kick a user from the proxy. Only usable by account owners
 
 **Usage**
+
   ```kick <player>```
 
 
@@ -342,6 +357,7 @@ Changes the current release channel.
 **Aliases:** `release` / `releaseChannel`
 
 **Usage**
+
   ```channel list```
 
   ```channel set <platform> <minecraft version>```
@@ -352,6 +368,7 @@ Changes the current release channel.
 Change the server the proxy connects to.
 
 **Usage**
+
   ```server <IP>```
 
   ```server <IP> <port>```
@@ -376,6 +393,7 @@ The `timeout` arguments configures how long until players are kicked due no pack
 
 
 **Usage**
+
   ```serverConnection proxyIP <ip>```
 
   ```serverConnection bind port <port>```
@@ -413,6 +431,7 @@ Where Colors Are Used:
 **Aliases:** `color`
 
 **Usage**
+
   ```theme list```
 
   ```theme primary <color>```
@@ -438,6 +457,7 @@ Show and interact with the player's inventory
 **Aliases:** `inv`
 
 **Usage**
+
   ```inventory```
 
   ```inventory show```
@@ -460,6 +480,7 @@ Generated maps cannot be larger than what chunks are currently cached in the pro
 
 
 **Usage**
+
   ```map render <mapId>```
 
   ```map render all```
@@ -478,6 +499,7 @@ Gets the playtime of someone on 2b2t
 **Aliases:** `pt`
 
 **Usage**
+
   ```playtime <playerName>```
 
 
@@ -486,6 +508,7 @@ Gets the playtime of someone on 2b2t
 Configure the mentions for 2b2t priority & priority ban updates
 
 **Usage**
+
   ```prio mentions on/off```
 
   ```prio banMentions on/off```
@@ -498,6 +521,7 @@ Configure the mentions for 2b2t priority & priority ban updates
 Send notification messages when a client connects to the proxy
 
 **Usage**
+
   ```clientConnectionMessages on/off```
 
 
@@ -512,6 +536,7 @@ Prints the current 2b2t queue status
 Configure warning messages for when 2b2t queue positions are reached
 
 **Usage**
+
   ```queueWarning on/off```
 
   ```queueWarning position <integer>```
@@ -530,6 +555,7 @@ Gets the first and last times a player was seen on 2b2t
 **Aliases:** `firstseen` / `lastseen`
 
 **Usage**
+
   ```seen <playerName>```
 
 
@@ -538,6 +564,7 @@ Gets the first and last times a player was seen on 2b2t
 Gets the 2b2t stats of a player
 
 **Usage**
+
   ```stats <playerName>```
 
 
@@ -557,6 +584,7 @@ Limits player actions
 **Aliases:** `al`
 
 **Usage**
+
   ```actionLimiter on/off```
 
   ```actionLimiter allowMovement on/off```
@@ -596,6 +624,7 @@ If Queue ETA calc is disabled, connects will occur exactly at the set times inst
 
 
 **Usage**
+
   ```activeHours on/off```
 
   ```activeHours timezone <timezone ID>```
@@ -616,6 +645,7 @@ Configure the AntiAFK feature
 **Aliases:** `afk`
 
 **Usage**
+
   ```antiAFK on/off```
 
   ```antiAFK rotate on/off```
@@ -650,6 +680,7 @@ Inactivity is defined as not moving, fishing, or swinging - which are what preve
 
 
 **Usage**
+
   ```antiKick on/off```
 
   ```antiKick playerInactivityKickMins <minutes>```
@@ -670,6 +701,7 @@ Example: If your coordinates are [500, 800], rangeFactor=10 will cancel if the c
 
 
 **Usage**
+
   ```antiLeak on/off```
 
   ```antiLeak rangeCheck on/off```
@@ -682,6 +714,7 @@ Example: If your coordinates are [500, 800], rangeFactor=10 will cancel if the c
 Automatically equips the best armor in your inventory.
 
 **Usage**
+
   ```autoArmor on/off```
 
 
@@ -704,6 +737,7 @@ Global Settings:
 **Aliases:** `autoLog`
 
 **Usage**
+
   ```autoDisconnect on/off```
 
   ```autoDisconnect health <integer>```
@@ -724,6 +758,7 @@ Global Settings:
 Configures the AutoEat feature
 
 **Usage**
+
   ```autoEat on/off```
 
   ```autoEat health <int>```
@@ -738,6 +773,7 @@ Configures the AutoEat feature
 Configures the AutoFish module
 
 **Usage**
+
   ```autoFish on/off```
 
   ```autoFish castDelay <ticks>```
@@ -752,6 +788,7 @@ Configures the AutoFish module
 Configure the AutoReconnect feature
 
 **Usage**
+
   ```autoReconnect on/off```
 
   ```autoReconnect delay <seconds>```
@@ -764,6 +801,7 @@ Configure the AutoReconnect feature
 Configure the AutoReply feature
 
 **Usage**
+
   ```autoReply on/off```
 
   ```autoReply cooldown <seconds>```
@@ -776,6 +814,7 @@ Configure the AutoReply feature
 Automatically respawn the player after dying.
 
 **Usage**
+
   ```autoRespawn on/off```
 
   ```autoRespawn delay <milliseconds>```
@@ -786,6 +825,7 @@ Automatically respawn the player after dying.
 Automatically equips totems in the offhand
 
 **Usage**
+
   ```autoTotem on/off```
 
   ```autoTotem health <int>```
@@ -806,6 +846,7 @@ Includes whispers, chat, and system messages.
 
 
 **Usage**
+
   ```chatHistory on/off```
 
   ```chatHistory seconds <seconds>```
@@ -820,6 +861,7 @@ Includes whispers, chat, and system messages.
 Manages the entity ESP module
 
 **Usage**
+
   ```esp on/off```
 
 
@@ -828,6 +870,7 @@ Manages the entity ESP module
 Extra chat commands
 
 **Usage**
+
   ```extraChat hideChat on/off```
 
   ```extraChat hideWhispers on/off```
@@ -844,6 +887,7 @@ Extra chat commands
 Ignores a player
 
 **Usage**
+
   ```ignore add/del <player>```
 
   ```ignore list```
@@ -861,6 +905,7 @@ Custom targets list: http://gg.gg/19i5rc
 **Aliases:** `ka`
 
 **Usage**
+
   ```killAura on/off```
 
   ```killAura attackDelay <ticks>```
@@ -898,6 +943,7 @@ Additional recording modes can be configured in the `visualRange` command.
 
 
 **Usage**
+
   ```replay start```
 
   ```replay stop```
@@ -929,6 +975,7 @@ Servers being switched to must have transfers enabled and be on an MC version >=
 
 
 **Usage**
+
   ```switch register <name> <address> <port>```
 
   ```switch list```
@@ -943,6 +990,7 @@ Spams messages
 **Aliases:** `spam`
 
 **Usage**
+
   ```spammer on/off```
 
   ```spammer whisper on/off```
@@ -974,6 +1022,7 @@ Swaps the current controlling player to spectator mode.
 Automatically spooks nearby players
 
 **Usage**
+
   ```spook on/off```
 
   ```spook delay <ticks>```
@@ -986,6 +1035,7 @@ Automatically spooks nearby players
 Configures the stalk module which sends discord mentions when a player connects
 
 **Usage**
+
   ```stalk on/off```
 
   ```stalk list```
@@ -1002,6 +1052,7 @@ Configure the integrated ViaVersion module.
 
 
 **Usage**
+
   ```via zenithToServer on/off```
 
   ```via zenithToServer autoConfig on/off```
@@ -1029,6 +1080,7 @@ To add players to the friends list see the `friends` command.
 **Aliases:** `vr`
 
 **Usage**
+
   ```visualRange on/off```
 
   ```visualRange enter on/off```
@@ -1046,3 +1098,6 @@ To add players to the friends list see the `friends` command.
   ```visualRange replayRecording mode <enemy/all>```
 
   ```visualRange replayRecording cooldown <minutes>```
+
+
+
