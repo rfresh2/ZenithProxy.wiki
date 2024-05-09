@@ -18,13 +18,13 @@ N/A (e.g. `help`)
 
 ### connect
 
-Connect the current player to the server
+Connects ZenithProxy to the destination MC server
 
 **Aliases:** `c`
 
 ### disconnect
 
-Disconnect the current player from the server
+Disconnects ZenithProxy from the destination MC server
 
 **Aliases:** `dc`
 
@@ -45,7 +45,17 @@ ZenithProxy command list
 
 ### spectator
 
-Configure the Spectator feature
+Configures the Spectator feature.
+
+
+
+The spectator whitelist only allows players to join as spectators.
+
+Players who are regular whitelisted (i.e. with the `whitelist` command) can always join as spectators regardless.
+
+
+
+Spectator entities control what entity is used to represent spectators in-game.
 
 **Usage**
 
@@ -66,7 +76,7 @@ Configure the Spectator feature
 
 ### status
 
-Gets the current proxy status
+Prints the current status of ZenithProxy, the in-game player, and modules.
 
 **Aliases:** `s`
 
@@ -85,9 +95,11 @@ Restarts and updates the proxy software
 
 ### whitelist
 
-Manage the proxy's whitelist. Only usable by users with the account owner role.
+Manages the list of players allowed to login.
 
-    autoAddClient will automatically add the account logged into by ZenithProxy to the whitelist
+
+
+Whitelisted players are allowed to both control the account in-game and spectate.
 
 **Aliases:** `wl`
 
@@ -156,7 +168,13 @@ If this still fails, try one of the alternate auth types.
 
 ### autoUpdate
 
-Configures the autoupdater.
+Configures the AutoUpdater.
+
+
+
+Updates are not immediately applied while the client is connected.
+
+When an update is found, it will be applied 30 seconds after the next disconnect, or immediately if already disconnected.
 
 **Usage**
 
@@ -165,7 +183,21 @@ Configures the autoupdater.
 
 ### chatRelay
 
-Configures the ChatRelay feature
+Configures the Discord ChatRelay feature.
+
+
+
+The ChatRelay is a live feed of chat messages and/or connection messages from the server to a Discord channel.
+
+
+
+Mentions can be configured when a whisper is received or your name is seen in chat.
+
+
+
+Messages typed in the ChatRelay discord channel will be sent as chat messages in-game
+
+Discord message replies will be sent as whispers in-game
 
 **Usage**
 
@@ -192,7 +224,7 @@ Configures the ChatRelay feature
 
 ### clientConnection
 
-Manages the client's connection configuration
+Manages the connection configuration from ZenithProxy to the destination MC server.
 
 **Usage**
 
@@ -223,7 +255,7 @@ Manages the client's connection configuration
 
 ### commandConfig
 
-Configures settings related to ZenithProxy commands
+Configures ZenithProxy command prefixes and settings.
 
 **Usage**
 
@@ -240,7 +272,11 @@ Configures settings related to ZenithProxy commands
 
 ### database
 
-Configures what 2b2t server data is collected by the proxy. No database logs personal data.
+Configures the database module used for https://api.2b2t.vc
+
+
+
+This is disabled by default. No ZenithProxy users contribute or collect data, this is purely for use with my own accounts.
 
 **Aliases:** `db`
 
@@ -267,7 +303,7 @@ Configures what 2b2t server data is collected by the proxy. No database logs per
 
 ### debug
 
-Debug settings for developers
+Debug settings for features in testing or for use in development.
 
 **Usage**
 
@@ -298,7 +334,7 @@ Debug settings for developers
 
 ### discord
 
-Manages the discord bot configuration
+Manages the Discord bot's configuration
 
 **Usage**
 
@@ -323,7 +359,7 @@ Manages the discord bot configuration
 
 ### displayCoords
 
-Sets whether proxy status commands should display coordinates. Only usable by account owner(s).
+Configures whether the discord bot's messages should display coordinates. Only usable by account owner(s).
 
 **Aliases:** `coords`
 
@@ -349,7 +385,7 @@ Friends change behavior for various modules like VisualRange, KillAura, and Auto
 
 ### kick
 
-Kick a user from the proxy. Only usable by account owners
+Kick a player from the proxy. Only usable by account owners
 
 **Usage**
 
@@ -358,11 +394,21 @@ Kick a user from the proxy. Only usable by account owners
 
 ### reconnect
 
-disconnect and reconnect the proxy client
+Disconnect and reconnects from the destination MC server.
+
+
+
+Can be used to perform a reconnect "queue skip" on 2b2t
 
 ### channel
 
-Changes the current release channel.
+Configures the current AutoUpdater release channel.
+
+
+
+The release channel is a combination of a platform (java or linux) and a Minecraft protocol version.
+
+.
 
 **Aliases:** `release` / `releaseChannel`
 
@@ -375,7 +421,7 @@ Changes the current release channel.
 
 ### server
 
-Change the server the proxy connects to.
+Change the MC server ZenithProxy connects to.
 
 **Usage**
 
@@ -525,7 +571,7 @@ Generated maps cannot be larger than what chunks are currently cached in the pro
 
 ### playtime
 
-Gets the playtime of someone on 2b2t
+Gets the playtime of a player on 2b2t using https://api.2b2t.vc/
 
 **Aliases:** `pt`
 
@@ -536,7 +582,7 @@ Gets the playtime of someone on 2b2t
 
 ### prio
 
-Configure the mentions for 2b2t priority & priority ban updates
+Configure alerts for 2b2t priority queue status and bans
 
 **Usage**
 
@@ -549,7 +595,7 @@ Configure the mentions for 2b2t priority & priority ban updates
 
 ### clientConnectionMessages
 
-Send notification messages when a client connects to the proxy
+Send notification messages when a player connects to ZenithProxy
 
 **Usage**
 
@@ -558,13 +604,13 @@ Send notification messages when a client connects to the proxy
 
 ### queueStatus
 
-Prints the current 2b2t queue status
+Gets the current 2b2t queue length and wait ETA
 
 **Aliases:** `queue` / `q`
 
 ### queueWarning
 
-Configure warning messages for when 2b2t queue positions are reached
+Configure alerts sent when 2b2t queue positions are reached
 
 **Usage**
 
@@ -577,11 +623,11 @@ Configure warning messages for when 2b2t queue positions are reached
 
 ### raycast
 
-Raycast to the block in front of you
+Debug testing command. Gets the block or entity the player is currently looking at.
 
 ### seen
 
-Gets the first and last times a player was seen on 2b2t
+Gets the first and last times a player was seen on 2b2t using https://api.2b2t.vc
 
 **Aliases:** `firstseen` / `lastseen`
 
@@ -592,7 +638,7 @@ Gets the first and last times a player was seen on 2b2t
 
 ### stats
 
-Gets the 2b2t stats of a player
+Gets the 2b2t stats of a player using https://api.2b2t.vc
 
 **Usage**
 
@@ -601,7 +647,7 @@ Gets the 2b2t stats of a player
 
 ### tablist
 
-Displays the current server's tablist
+Prints the current MC server's player list
 
 **Aliases:** `tab`
 
@@ -610,7 +656,19 @@ Displays the current server's tablist
 
 ### actionLimiter
 
-Limits player actions
+Limits player actions and movements.
+
+
+
+Players who login with the same account as the one used by ZenithProxy will be immune to these restrictions.
+
+
+
+If the movement limits are reached by a player, they will be disconnected while the proxy account will stay logged in.
+
+
+
+Other limits do not disconnect players and instead cancel the actions.
 
 **Aliases:** `al`
 
@@ -678,7 +736,19 @@ If Queue ETA calc is disabled, connects will occur exactly at the set times inst
 
 ### antiAFK
 
-Configure the AntiAFK feature
+Configures the AntiAFK module.
+
+
+
+To avoid being kicked on 2b2t the only required action is swing OR walk.
+
+
+
+The walk action will move the player roughly in a square shape. To avoid falling down any ledges, enable safeWalk
+
+
+
+For delay settings, 1 tick = 50ms
 
 **Aliases:** `afk`
 
@@ -688,19 +758,19 @@ Configure the AntiAFK feature
 
   ```antiAFK rotate on/off```
 
-  ```antiAFK rotate delay <int>```
+  ```antiAFK rotate delay <ticks>```
 
   ```antiAFK swing on/off```
 
-  ```antiAFK swing delay <int>```
+  ```antiAFK swing delay <ticks>```
 
   ```antiAFK walk on/off```
 
-  ```antiAFK walk delay <int>```
+  ```antiAFK walk delay <ticks>```
 
   ```antiAFK safeWalk on/off```
 
-  ```antiAFK walkDistance <int>```
+  ```antiAFK walkDistance <ticks>```
 
   ```antiAFK jump on/off```
 
@@ -713,7 +783,9 @@ Configure the AntiAFK feature
 
 ### antiKick
 
-AntiKick automatically kicks players controlling the proxy client if they are inactive for a set amount of time.
+AntiKick kicks players controlling the proxy client if they are inactive for a set amount of time.
+
+
 
 Inactivity is defined as not moving, fishing, or swinging - which are what prevents 2b2t from kicking players.
 
@@ -809,7 +881,7 @@ Global Settings:
 
 ### autoEat
 
-Configures the AutoEat feature
+Configures the AutoEat module
 
 **Usage**
 
@@ -824,7 +896,11 @@ Configures the AutoEat feature
 
 ### autoFish
 
-Configures the AutoFish module
+Configures the AutoFish module.
+
+
+
+AutoFishing will prevent you from being AFK kicked. It's recommended to disable AntiAFK.
 
 **Usage**
 
@@ -839,7 +915,7 @@ Configures the AutoFish module
 
 ### autoReconnect
 
-Configure the AutoReconnect feature
+Configures the AutoReconnect module
 
 **Usage**
 
@@ -852,7 +928,11 @@ Configure the AutoReconnect feature
 
 ### autoReply
 
-Configure the AutoReply feature
+Configures the AutoReply module.
+
+
+
+Automatically replies to whispers with a custom message.
 
 **Usage**
 
@@ -865,7 +945,7 @@ Configure the AutoReply feature
 
 ### autoRespawn
 
-Automatically respawn the player after dying.
+Automatically respawns the player after dying.
 
 **Usage**
 
@@ -921,7 +1001,11 @@ Manages the entity ESP module
 
 ### extraChat
 
-Extra chat commands
+Configures the ExtraChat module.
+
+
+
+Allows hiding types of messages in-game or in the terminal chat log.
 
 **Usage**
 
@@ -938,7 +1022,7 @@ Extra chat commands
 
 ### ignore
 
-Ignores a player
+Hides chat and death messages and notifications for a configured list of players.
 
 **Usage**
 
@@ -1019,7 +1103,7 @@ Additional recording modes can be configured in the `visualRange` command.
 
 ### respawn
 
-Performs a player respawn
+Performs a respawn
 
 ### sendMessage
 
@@ -1050,7 +1134,7 @@ Servers being switched to must have transfers enabled and be on an MC version >=
 
 ### spammer
 
-Spams messages
+Spams messages or whispers in-game. Use with caution, this can and will get you muted.
 
 **Aliases:** `spam`
 
@@ -1083,7 +1167,11 @@ Swaps the current controlling player to spectator mode.
 
 ### spook
 
-Automatically spooks nearby players
+Rotates and stares at players in visual range.
+
+
+
+Can often confuse other players in-game into thinking you are a real player.
 
 **Usage**
 
@@ -1096,7 +1184,7 @@ Automatically spooks nearby players
 
 ### stalk
 
-Configures the stalk module which sends discord mentions when a player connects
+Sends alerts when players join or leave
 
 **Usage**
 
