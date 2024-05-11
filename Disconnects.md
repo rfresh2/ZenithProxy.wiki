@@ -94,3 +94,8 @@ ZenithProxy is either unable to login to your MC account or join a server becaus
 > You are already connected to this proxy
 
 The account you're connecting to 2b2t with is already logged into 2b2t.
+
+# Illegal Disconnect
+> Illegal characters in chat
+
+You are using a client with an IllegalDisconnect setting. This is often a setting in AutoDisconnect modules. There is a glitch on 2b2t that causes the player to stay logged in after you disconnect sometimes. Your client is forcing 2b2t to kick you so you avoid getting that glitch.
