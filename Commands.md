@@ -1132,6 +1132,14 @@ Servers being switched to must have transfers enabled and be on an MC version >=
   ```switch <name>```
 
 
+### skin
+
+Temporarily change your skin to another player's skin.
+
+
+
+This is only client-side and only affects how you see yourself.
+
 ### spammer
 
 Spams messages or whispers in-game. Use with caution, this can and will get you muted.
