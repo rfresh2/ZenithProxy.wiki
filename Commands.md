@@ -22,11 +22,21 @@ Connects ZenithProxy to the destination MC server
 
 **Aliases:** `c`
 
+**Usage**
+
+  ```connect```
+
+
 ### disconnect
 
 Disconnects ZenithProxy from the destination MC server
 
 **Aliases:** `dc`
+
+**Usage**
+
+  ```disconnect```
+
 
 ### help
 
@@ -92,6 +102,11 @@ Prints the current status of ZenithProxy, the in-game player, and modules.
 Restarts and updates the proxy software
 
 **Aliases:** `restart` / `shutdown` / `reboot`
+
+**Usage**
+
+  ```update```
+
 
 ### whitelist
 
@@ -331,6 +346,8 @@ Debug settings for features in testing or for use in development.
 
   ```debug teleportResync on/off```
 
+  ```debug ncpStrictInventory on/off```
+
 
 ### discord
 
@@ -399,6 +416,11 @@ Disconnect and reconnects from the destination MC server.
 
 
 Can be used to perform a reconnect "queue skip" on 2b2t
+
+**Usage**
+
+  ```reconnect```
+
 
 ### channel
 
@@ -522,6 +544,11 @@ Where Colors Are Used:
 
 Transfers connected players to a destination MC server
 
+**Usage**
+
+  ```transfer```
+
+
 
 ## Info Commands
 
@@ -608,6 +635,11 @@ Gets the current 2b2t queue length and wait ETA
 
 **Aliases:** `queue` / `q`
 
+**Usage**
+
+  ```queueStatus```
+
+
 ### queueWarning
 
 Configure alerts sent when 2b2t queue positions are reached
@@ -624,6 +656,11 @@ Configure alerts sent when 2b2t queue positions are reached
 ### raycast
 
 Debug testing command. Gets the block or entity the player is currently looking at.
+
+**Usage**
+
+  ```raycast```
+
 
 ### seen
 
@@ -650,6 +687,11 @@ Gets the 2b2t stats of a player using https://api.2b2t.vc
 Prints the current MC server's player list
 
 **Aliases:** `tab`
+
+**Usage**
+
+  ```tablist```
+
 
 
 ## Module Commands
@@ -1105,11 +1147,21 @@ Additional recording modes can be configured in the `visualRange` command.
 
 Performs a respawn
 
+**Usage**
+
+  ```respawn```
+
+
 ### sendMessage
 
 Sends a message in-game.
 
 **Aliases:** `say` / `msg` / `m`
+
+**Usage**
+
+  ```sendMessage```
+
 
 ### switch
 
@@ -1139,6 +1191,11 @@ Temporarily change your skin to another player's skin.
 
 
 This is only client-side and only affects how you see yourself.
+
+**Usage**
+
+  ```skin```
+
 
 ### spammer
 
@@ -1172,6 +1229,11 @@ Spams messages or whispers in-game. Use with caution, this can and will get you 
 ### swap
 
 Swaps the current controlling player to spectator mode.
+
+**Usage**
+
+  ```swap```
+
 
 ### spook
 
