@@ -257,6 +257,8 @@ Manages the connection configuration from ZenithProxy to the destination MC serv
 
   ```clientConnection proxy password <password>```
 
+  ```clientConnection proxy auth clear```
+
   ```clientConnection bindAddress <address>```
 
   ```clientConnection timeout on/off```
