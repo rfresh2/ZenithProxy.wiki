@@ -1006,6 +1006,8 @@ Automatically equips totems in the offhand
 
   ```autoTotem on/off```
 
+  ```autoTotem inGame on/off```
+
   ```autoTotem health <int>```
 
   ```autoTotem popAlert on/off```
