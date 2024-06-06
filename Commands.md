@@ -404,9 +404,11 @@ Friends change behavior for various modules like VisualRange, KillAura, and Auto
 
 ### kick
 
-Kick a player from the proxy. Only usable by account owners
+Kicks all players or a specific player. Only usable by account owners.
 
 **Usage**
+
+  ```kick```
 
   ```kick <player>```
 
@@ -1250,8 +1252,6 @@ Can often confuse other players in-game into thinking you are a real player.
 **Usage**
 
   ```spook on/off```
-
-  ```spook delay <ticks>```
 
   ```spook mode <visualRange/nearest>```
 
