@@ -350,6 +350,8 @@ Debug settings for features in testing or for use in development.
 
   ```debug ncpStrictInventory on/off```
 
+  ```debug clientTickFixedDelay on/off```
+
 
 ### discord
 
@@ -957,6 +959,19 @@ AutoFishing will prevent you from being AFK kicked. It's recommended to disable 
   ```autoFish rotation <yaw> <pitch>```
 
   ```autoFish rotation sync```
+
+
+### autoMend
+
+Equips items that are both damaged and have the mending enchantment to the offhand.
+
+
+
+Can be enabled while at an XP farm to repair items in your inventory.
+
+**Usage**
+
+  ```autoMend on/off```
 
 
 ### autoReconnect
