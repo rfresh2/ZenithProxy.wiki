@@ -324,6 +324,8 @@ Debug settings for features in testing or for use in development.
 
 **Usage**
 
+  ```debug deprecationWarning on/off```
+
   ```debug sync inventory```
 
   ```debug sync chunks```
@@ -350,7 +352,7 @@ Debug settings for features in testing or for use in development.
 
   ```debug ncpStrictInventory on/off```
 
-  ```debug clientTickFixedDelay on/off```
+  ```debug clientTickFixedRate on/off```
 
 
 ### discord
@@ -510,6 +512,8 @@ The `timeout` arguments configures how long until players are kicked due no pack
 
   ```serverConnection timeout <seconds>```
 
+  ```serverConnection autoConnectOnLogin on/off```
+
 
 ### theme
 
@@ -557,6 +561,41 @@ Transfers connected players to a destination MC server
 
 
 ## Info Commands
+
+### connectionTest
+
+Tests whether this proxy or another MC server is accessible from the public internet.
+
+
+
+If the test succeeds, that means other people can connect.
+
+
+
+If the test fails, either the `proxyIP` setting is not set to a public IP address or your instance is not
+
+exposed on the public internet.
+
+
+
+To configure the `proxyIP` use the `help serverConnection` command
+
+
+
+On a VPS this is usually due to a firewall needing to be disabled.
+
+
+
+On a home PC you would need both disable any firewall and configure port forwarding in your router.
+
+**Usage**
+
+  ```connectionTest```
+
+  ```connectionTest <address>```
+
+  ```connectionTest testOnStart on/off```
+
 
 ### inventory
 
