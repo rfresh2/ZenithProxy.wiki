@@ -234,6 +234,8 @@ Discord message replies will be sent as whispers in-game
 
   ```chatRelay mentionsWhileConnected on/off```
 
+  ```chatRelay ignoreQueue on/off```
+
   ```chatRelay sendMessages on/off```
 
 
@@ -353,6 +355,10 @@ Debug settings for features in testing or for use in development.
   ```debug ncpStrictInventory on/off```
 
   ```debug clientTickFixedRate on/off```
+
+  ```debug debugLogs on/off```
+
+  ```debug blockProtocolSwitchRaceCondition on/off```
 
 
 ### discord
@@ -925,11 +931,17 @@ Automatically equips the best armor in your inventory.
 
 Configures the AutoDisconnect module.
 
+
+
+Every mode and setting requires the module to be enabled to be active.
+
+
+
 Modes:
 
 
 
-  * Health: Disconnects when health is below a set threshold
+  * Health: Disconnects when health is below a set threshold level
 
   * Thunder: Disconnects during thunderstorms (i.e. avoid lightning burning down bases)
 
@@ -939,7 +951,7 @@ Multiple modes can be enabled, they are non-exclusive
 
 
 
-Global Settings:
+Settings non-exclusive to modes:
 
   * WhilePlayerConnected: If AutoDisconnect should disconnect while a player is controlling the proxy account
 
@@ -952,6 +964,8 @@ Global Settings:
 **Usage**
 
   ```autoDisconnect on/off```
+
+  ```autoDisconnect health on/off```
 
   ```autoDisconnect health <integer>```
 
