@@ -4,7 +4,7 @@
 ![Create Droplet](https://github.com/rfresh2/ZenithProxy/assets/89827146/06c9b747-80a4-42e1-b3a5-e5eaa9cbf4c9)
 
 ## Select OS and Specs
-![OS and Plan Settings](https://github.com/rfresh2/ZenithProxy/assets/89827146/b2a37404-164b-401d-b691-57dbb7765fdb)
+![OS and Plan Settings](https://github.com/rfresh2/ZenithProxy/assets/89827146/af2a8165-e75d-4a7a-91b3-807f137977da)
 
 ## Setup Authentication
 
@@ -50,7 +50,31 @@ Open the terminal and type:
 
 ![SSH example](https://github.com/rfresh2/ZenithProxy/assets/89827146/09133dd4-7e9b-4be1-b1ee-8dd4dcce9cc6)
 
+## Setup and Launch ZenithProxy
+
+Start a tmux session:
+
+`tmux`
+
+If you did this successfully you should see a big green bar appear at the bottom
+
+![WindowsTerminal_gLRdnJHZsA](https://github.com/rfresh2/ZenithProxy/assets/89827146/b68a3721-28a9-438b-a1c9-e2002765db71)
 
 
 
+Change directories to the ZenithProxy folder:
 
+`cd ZenithProxy`
+
+Run the launcher:
+
+`./launch`
+
+During setup, select the `linux` platform:
+
+
+![WindowsTerminal_aKE1kzv9Yw](https://github.com/rfresh2/ZenithProxy/assets/89827146/3a8c93ca-567b-406a-9dc0-637b0bb432dd)
+
+Complete the rest of the setup and you're done. 
+
+See the main [README](https://github.com/rfresh2/ZenithProxy) and [commands documentation](https://github.com/rfresh2/ZenithProxy/wiki/Commands) for more info.
