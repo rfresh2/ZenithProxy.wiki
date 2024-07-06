@@ -28,7 +28,7 @@ Script link: https://github.com/rfresh2/ZenithProxy/blob/1.20.1/scripts/cloud-in
 
 ![Copy Paste the Setup script](https://github.com/rfresh2/ZenithProxy/assets/89827146/9e557921-8061-49e6-9d0b-7ec64d2ecc4d)
 
-The setup script will automatically download the ZenithProxy launcher, and install all the required tools.
+The setup script will automatically download the ZenithProxy launcher to `~/ZenithProxy`, and install recommended tools like `tmux`.
 
 ## Create Droplet
 ![Create droplet](https://github.com/rfresh2/ZenithProxy/assets/89827146/3daeb5c4-d3de-4a50-b9d3-c1728c8324d8)
@@ -59,8 +59,6 @@ Start a tmux session:
 If you did this successfully you should see a big green bar appear at the bottom
 
 ![WindowsTerminal_gLRdnJHZsA](https://github.com/rfresh2/ZenithProxy/assets/89827146/b68a3721-28a9-438b-a1c9-e2002765db71)
-
-
 
 Change directories to the ZenithProxy folder:
 
