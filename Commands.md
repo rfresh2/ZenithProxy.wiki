@@ -743,6 +743,8 @@ Prints the current MC server's player list
 
   ```tablist```
 
+  ```tablist header```
+
 
 
 ## Module Commands
