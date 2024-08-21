@@ -67,6 +67,12 @@ Players who are regular whitelisted (i.e. with the `whitelist` command) can alwa
 
 Spectator entities control what entity is used to represent spectators in-game.
 
+
+
+Full commands allow spectators access to all standard ZenithProxy commands like `connect`, `disconnect`, etc.
+
+If this is disabled, spectators only have access to a limited set of core commands.
+
 **Usage**
 
   ```spectator on/off```
@@ -82,6 +88,10 @@ Spectator entities control what entity is used to represent spectators in-game.
   ```spectator entity <entity>```
 
   ```spectator chat on/off```
+
+  ```spectator fullCommands on/off```
+
+  ```spectator fullCommands requireRegularWhitelist on/off```
 
 
 ### status
@@ -348,6 +358,8 @@ Debug settings for features in testing or for use in development.
 
   ```debug kickDisconnect on/off```
 
+  ```debug kickDisconnect mode <chat/inv>```
+
   ```debug dc```
 
   ```debug teleportResync on/off```
@@ -519,6 +531,39 @@ The `timeout` arguments configures how long until players are kicked due no pack
   ```serverConnection timeout <seconds>```
 
   ```serverConnection autoConnectOnLogin on/off```
+
+
+### spectatorEntity
+
+Changes the current spectator entity. Only usable by spectators
+
+**Aliases:** `e`
+
+**Usage**
+
+  ```spectatorEntity```
+
+  ```spectatorEntity <entity>```
+
+
+### entityToggle
+
+Toggles the visibility of spectator entities. Only usable by spectators.
+
+**Aliases:** `etoggle`
+
+**Usage**
+
+  ```entityToggle```
+
+
+### playerCam
+
+Toggles spectators between player and entity cameras. Only usable by spectators
+
+**Usage**
+
+  ```playerCam```
 
 
 ### theme
@@ -813,6 +858,8 @@ If Queue ETA calc is disabled, connects will occur exactly at the set times inst
  Time zone Ids ("TZ Identifier" column): https://w.wiki/A2fd
 
  Time format: XX:XX, e.g.: 1:42, 14:42, 14:01
+
+**Aliases:** `schedule`
 
 **Usage**
 
@@ -1389,6 +1436,8 @@ To add players to the friends list see the `friends` command.
 **Usage**
 
   ```visualRange on/off```
+
+  ```visualRange list```
 
   ```visualRange enter on/off```
 
