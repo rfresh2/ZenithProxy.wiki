@@ -176,7 +176,7 @@ If this still fails, try one of the alternate auth types.
 
   ```auth alwaysRefreshOnLogin on/off```
 
-  ```auth type <deviceCode/emailAndPassword/deviceCode2/meteor/prism>```
+  ```auth type <deviceCode/emailAndPassword/deviceCode2/prism>```
 
   ```auth email <email>```
 
@@ -512,7 +512,7 @@ The `timeout` arguments configures how long until players are kicked due no pack
 
   ```serverConnection proxyIP <ip>```
 
-  ```serverConnection bind port <port>```
+  ```serverConnection port <port>```
 
   ```serverConnection ping on/off```
 
@@ -1217,6 +1217,8 @@ Custom targets list: https://gg.gg/19i5rc
   ```killAura targetPlayers on/off```
 
   ```killAura targetHostileMobs on/off```
+
+  ```killAura targetHostileMobs onlyAggressive on/off```
 
   ```killAura targetNeutralMobs on/off```
 
