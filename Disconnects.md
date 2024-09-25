@@ -46,6 +46,10 @@ You can configure ZenithProxy's behavior with commands, see `help clientConnecti
 
 > Connection closed
 
+> java.net.SocketException: Connection Reset
+
+> io.netty.channel.unix.Errors$NativeIoException: Broken Pipe
+
 The internet connection to 2b2t was closed by your operating system. Could be either you or 2b2t that has an internet connection issue.
 
 # Connection Issue (2b2t)
