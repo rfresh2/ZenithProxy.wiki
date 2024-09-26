@@ -228,6 +228,8 @@ Discord message replies will be sent as whispers in-game
 
   ```chatRelay on/off```
 
+  ```chatRelay channel <channelId>```
+
   ```chatRelay connectionMessages on/off```
 
   ```chatRelay whispers on/off```
@@ -375,15 +377,17 @@ Debug settings for features in testing or for use in development.
 
 ### discord
 
-Manages the Discord bot's configuration
+Manages the Discord bot's configuration.
+
+
+
+The relay is configured using the `chatRelay` command
 
 **Usage**
 
   ```discord on/off```
 
   ```discord channel <channel ID>```
-
-  ```discord relayChannel <channel ID>```
 
   ```discord token <token>```
 
@@ -1401,6 +1405,8 @@ Configure the integrated ViaVersion module.
 **Usage**
 
   ```via zenithToServer on/off```
+
+  ```via zenithToServer disableOn2b2t on/off```
 
   ```via zenithToServer autoConfig on/off```
 
