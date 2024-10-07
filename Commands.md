@@ -393,6 +393,8 @@ The relay is configured using the `chatRelay` command
 
   ```discord role <role ID>```
 
+  ```discord relayChannel <channelId>```
+
   ```discord manageProfileImage on/off```
 
   ```discord manageNickname on/off```
@@ -1269,7 +1271,9 @@ Additional recording modes can be configured in the `visualRange` command.
 
   ```replay maxRecordingTime <minutes>```
 
-  ```replay autoRecordMode <off/proxyConnected/playerConnected>```
+  ```replay autoRecord mode <off/proxyConnected/playerConnected/health>```
+
+  ```replay autoRecord health <integer>```
 
 
 ### respawn
@@ -1450,6 +1454,12 @@ To add players to the friends list see the `friends` command.
   ```visualRange enter on/off```
 
   ```visualRange enter mention on/off```
+
+  ```visualRange enter whisper on/off```
+
+  ```visualRange enter whisper message <message>```
+
+  ```visualRange enter whisper cooldown <seconds>```
 
   ```visualRange leave on/off```
 
