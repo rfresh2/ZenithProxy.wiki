@@ -338,8 +338,6 @@ Debug settings for features in testing or for use in development.
 
 **Usage**
 
-  ```debug deprecationWarning on/off```
-
   ```debug sync inventory```
 
   ```debug sync chunks```
@@ -354,13 +352,9 @@ Debug settings for features in testing or for use in development.
 
   ```debug packetLog filter <string>```
 
-  ```debug sendChunksBeforePlayerSpawn on/off```
-
   ```debug binaryNbtComponentSerializer on/off```
 
   ```debug kickDisconnect on/off```
-
-  ```debug kickDisconnect mode <chat/inv>```
 
   ```debug dc```
 
@@ -368,11 +362,7 @@ Debug settings for features in testing or for use in development.
 
   ```debug ncpStrictInventory on/off```
 
-  ```debug clientTickFixedRate on/off```
-
   ```debug debugLogs on/off```
-
-  ```debug blockProtocolSwitchRaceCondition on/off```
 
 
 ### discord
