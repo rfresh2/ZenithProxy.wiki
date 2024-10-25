@@ -364,6 +364,8 @@ Debug settings for features in testing or for use in development.
 
   ```debug debugLogs on/off```
 
+  ```debug serverRestartReconnect on/off```
+
 
 ### discord
 
@@ -1200,7 +1202,7 @@ Attacks entities near the player.
 
 
 
-Custom targets list: https://gg.gg/19i5rc
+Custom targets list: https://t.ly/RLreZ
 
 **Aliases:** `ka`
 
