@@ -331,6 +331,8 @@ This is disabled by default. No ZenithProxy users contribute or collect data, th
 
   ```database tablist on/off```
 
+  ```database playtime on/off```
+
 
 ### debug
 
@@ -646,6 +648,43 @@ On a home PC you would need both disable any firewall and configure port forward
   ```connectionTest testOnStart on/off```
 
 
+### discordNotifications
+
+Configures various discord notifications regarding player and proxy connections, deaths, and more.
+
+**Aliases:** `alerts` / `notifications`
+
+**Usage**
+
+  ```discordNotifications role set <roleId>```
+
+  ```discordNotifications role reset```
+
+  ```discordNotifications connect mention on/off```
+
+  ```discordNotifications online mention on/off```
+
+  ```discordNotifications disconnect mention on/off```
+
+  ```discordNotifications startQueue mention on/off```
+
+  ```discordNotifications death mention on/off```
+
+  ```discordNotifications serverRestart mention on/off```
+
+  ```discordNotifications loginFailed mention on/off```
+
+  ```discordNotifications clientConnect mention on/off```
+
+  ```discordNotifications clientDisconnect mention on/off```
+
+  ```discordNotifications spectatorConnect mention on/off```
+
+  ```discordNotifications spectatorDisconnect mention on/off```
+
+  ```discordNotifications nonWhitelistedConnect mention on/off```
+
+
 ### inventory
 
 Show and interact with the player's inventory
@@ -711,16 +750,9 @@ Configure alerts for 2b2t priority queue status and bans
 
   ```prio banMentions on/off```
 
-  ```prio check```
+  ```prio banCheck```
 
-
-### clientConnectionMessages
-
-Send notification messages when a player connects to ZenithProxy
-
-**Usage**
-
-  ```clientConnectionMessages on/off```
+  ```prio banCheck <playerName>```
 
 
 ### queueStatus
