@@ -366,8 +366,6 @@ Debug settings for features in testing or for use in development.
 
   ```debug debugLogs on/off```
 
-  ```debug serverRestartReconnect on/off```
-
 
 ### discord
 
