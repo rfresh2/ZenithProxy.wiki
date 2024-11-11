@@ -190,6 +190,8 @@ If this still fails, try one of the alternate auth types.
 
   ```auth useClientConnectionProxy on/off```
 
+  ```auth chatSigning on/off```
+
 
 ### autoUpdate
 
@@ -366,6 +368,8 @@ Debug settings for features in testing or for use in development.
 
   ```debug debugLogs on/off```
 
+  ```debug chunkCacheFullbright on/off```
+
 
 ### discord
 
@@ -524,6 +528,8 @@ The `timeout` arguments configures how long until players are kicked due no pack
 
   ```serverConnection ping log on/off```
 
+  ```serverConnection enforceMatchingConnectingAddress on/off```
+
   ```serverConnection timeout on/off```
 
   ```serverConnection timeout <seconds>```
@@ -606,6 +612,33 @@ Transfers connected players to a destination MC server
 **Usage**
 
   ```transfer```
+
+
+### unsupported
+
+Unsupported settings that cause critical security issues.
+
+
+
+Do not use edit these unless you absolutely understand what you are doing.
+
+
+
+No user support will be provided if you modify any of these settings.
+
+
+
+All subcommands are only usable from the terminal.
+
+**Usage**
+
+  ```unsupported whitelist on/off```
+
+  ```unsupported verifyUsers on/off```
+
+  ```unsupported auth type offline```
+
+  ```unsupported auth offlineUsername <username>```
 
 
 
@@ -1202,6 +1235,8 @@ Allows hiding types of messages in-game or in the terminal chat log.
 
 **Usage**
 
+  ```extraChat on/off```
+
   ```extraChat hideChat on/off```
 
   ```extraChat hideWhispers on/off```
@@ -1232,7 +1267,7 @@ Attacks entities near the player.
 
 
 
-Custom targets list: https://t.ly/RLreZ
+Custom targets list: https://link.2b2t.vc/1
 
 **Aliases:** `ka`
 
