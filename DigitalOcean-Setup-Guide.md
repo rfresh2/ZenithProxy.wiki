@@ -24,7 +24,7 @@ There are instructions for how to setup SSH keys if you click the "Add SSH Key" 
 
 ## Copy Paste the Setup script
 
-Script link: https://github.com/rfresh2/ZenithProxy/blob/1.20.1/scripts/cloud-init.yaml
+Script link: https://github.com/rfresh2/ZenithProxy/blob/1.21.0/scripts/cloud-init.yaml
 
 ![Copy Paste the Setup script](https://github.com/rfresh2/ZenithProxy/assets/89827146/9e557921-8061-49e6-9d0b-7ec64d2ecc4d)
 
