@@ -1057,6 +1057,8 @@ Modes:
 
   * Unknown Player: Disconnects when a player not on the friends list, whitelist, or spectator whitelist is in visual range
 
+  * TotemPop: Disconnects when your totem is popped
+
 Multiple modes can be enabled, they are non-exclusive
 
 
@@ -1082,6 +1084,8 @@ Settings non-exclusive to modes:
   ```autoDisconnect thunder on/off```
 
   ```autoDisconnect unknownPlayer on/off```
+
+  ```autoDisconnect totemPop on/off```
 
   ```autoDisconnect whilePlayerConnected on/off```
 
