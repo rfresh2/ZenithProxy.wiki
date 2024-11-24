@@ -370,6 +370,8 @@ Debug settings for features in testing or for use in development.
 
   ```debug chunkCacheFullbright on/off```
 
+  ```debug enforceSpawnSeq on/off```
+
 
 ### discord
 
@@ -1344,6 +1346,23 @@ Performs a respawn
 **Usage**
 
   ```respawn```
+
+
+### rotate
+
+Rotates the bot in-game.
+
+
+
+Note that many other modules can change the player's rotation after this command is executed.
+
+**Usage**
+
+  ```rotate <yaw> <pitch>```
+
+  ```rotate yaw <yaw>```
+
+  ```rotate pitch <pitch>```
 
 
 ### sendMessage
