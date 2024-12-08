@@ -39,4 +39,4 @@ Enter ".\launch.bat" and press enter
 
 That's it. Complete the rest of the setup.
 
-Refer to the main readme help with following setup: https://github.com/rfresh2/ZenithProxy
+Refer to the main readme for any additional help: https://github.com/rfresh2/ZenithProxy
