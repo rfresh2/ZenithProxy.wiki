@@ -801,15 +801,23 @@ Gets the current 2b2t queue length and wait ETA
 
 ### queueWarning
 
-Configure alerts sent when 2b2t queue positions are reached
+Configure warnings sent when 2b2t queue positions are reached.
+
+
+
+The list of queue positions to send the warnings can be configured, each with an optional mention.
 
 **Usage**
 
   ```queueWarning on/off```
 
-  ```queueWarning position <integer>```
+  ```queueWarning list```
 
-  ```queueWarning mention on/off```
+  ```queueWarning clear```
+
+  ```queueWarning add <position> mention```
+
+  ```queueWarning del <position>```
 
 
 ### raycast
@@ -920,7 +928,7 @@ If Queue ETA calc is disabled, connects will occur exactly at the set times inst
 
  Time zone Ids ("TZ Identifier" column): https://w.wiki/A2fd
 
- Time format: XX:XX, e.g.: 1:42, 14:42, 14:01
+ Time format: hh:mm, Examples: 1:42, 14:42, 14:01
 
 **Aliases:** `schedule`
 
@@ -934,7 +942,7 @@ If Queue ETA calc is disabled, connects will occur exactly at the set times inst
 
   ```activeHours status```
 
-  ```activeHours forceReconnect on/off```
+  ```activeHours whilePlayerConnected on/off```
 
   ```activeHours queueEtaCalc on/off```
 
@@ -1422,6 +1430,8 @@ Spams messages or whispers in-game. Use with caution, this can and will get you 
 
   ```spammer whisper on/off```
 
+  ```spammer whilePlayerConnected on/off```
+
   ```spammer delayTicks <int>```
 
   ```spammer randomOrder on/off```
@@ -1552,6 +1562,25 @@ To add players to the friends list see the `friends` command.
   ```visualRange replayRecording mode <enemy/all>```
 
   ```visualRange replayRecording cooldown <minutes>```
+
+
+### wander
+
+Randomly moves the player around in the world
+
+**Usage**
+
+  ```wander on/off```
+
+  ```wander turn on/off```
+
+  ```wander turnDelaySeconds <integer>```
+
+  ```wander jump on/off```
+
+  ```wander jumpDelaySeconds <integer>```
+
+  ```wander sneak on/off```
 
 
 
