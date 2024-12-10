@@ -4,6 +4,9 @@
 ![Create Droplet](https://github.com/rfresh2/ZenithProxy/assets/89827146/06c9b747-80a4-42e1-b3a5-e5eaa9cbf4c9)
 
 ## Select OS and Specs
+Select New York (any datacenter) for lowest ping to 2b2t and best connection reliability
+![firefox_ilTn3fQltF](https://github.com/user-attachments/assets/d3014e49-9b72-46f6-aebc-c1a11489aa8a)
+
 ![OS and Plan Settings](https://github.com/rfresh2/ZenithProxy/assets/89827146/af2a8165-e75d-4a7a-91b3-807f137977da)
 
 ## Setup Authentication
