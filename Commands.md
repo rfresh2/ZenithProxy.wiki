@@ -401,6 +401,8 @@ The relay is configured using the `chatRelay` command
 
   ```discord showNonWhitelistIP on/off```
 
+  ```discord ignoreOtherBots on/off```
+
 
 ### displayCoords
 
@@ -797,6 +799,8 @@ Gets the current 2b2t queue length and wait ETA
 **Usage**
 
   ```queueStatus```
+
+  ```queueStatus refresh```
 
 
 ### queueWarning
@@ -1230,6 +1234,19 @@ Includes whispers, chat, and system messages.
   ```chatHistory spectators on/off```
 
 
+### click
+
+Clicks the block in front of you
+
+**Usage**
+
+  ```click hold```
+
+  ```click stop```
+
+  ```click left```
+
+
 ### esp
 
 Manages the entity ESP module
@@ -1322,6 +1339,10 @@ Replays can optionally be uploaded to discord if they are under the discord mess
 
 
 
+If a replay is too large for discord, it can be uploaded to https://file.io instead if `fileIoUpload` is enabled.
+
+
+
 A `maxRecordingTime` of 0 means there is no limit, however, recording are always stopped on disconnects.
 
 
@@ -1339,6 +1360,8 @@ Additional recording modes can be configured in the `visualRange` command.
   ```replay stop```
 
   ```replay discordUpload on/off```
+
+  ```replay fileIoUpload on/off```
 
   ```replay maxRecordingTime <minutes>```
 
@@ -1502,7 +1525,7 @@ Configure the integrated ViaVersion module.
 
   ```via zenithToServer disableOn2b2t on/off```
 
-  ```via zenithToServer autoConfig on/off```
+  ```via zenithToServer version auto```
 
   ```via zenithToServer version <MC version>```
 
@@ -1574,11 +1597,13 @@ Randomly moves the player around in the world
 
   ```wander turn on/off```
 
-  ```wander turnDelaySeconds <integer>```
+  ```wander turn delay <seconds>```
 
   ```wander jump on/off```
 
-  ```wander jumpDelaySeconds <integer>```
+  ```wander jump delay <seconds>```
+
+  ```wander jump inWater on/off```
 
   ```wander sneak on/off```
 
