@@ -91,6 +91,8 @@ If this is disabled, spectators only have access to a limited set of core comman
 
   ```spectator fullCommands on/off```
 
+  ```spectator fullCommands slashCommands on/off```
+
   ```spectator fullCommands requireRegularWhitelist on/off```
 
 
@@ -301,6 +303,8 @@ Configures ZenithProxy command prefixes and settings.
   ```commandConfig ingame slashCommands replaceServerCommands on/off```
 
   ```commandConfig ingame prefix <string>```
+
+  ```commandConfig ingame allowWhitelistedToUseAccountOwnerCommands on/off```
 
 
 ### database
@@ -1236,15 +1240,29 @@ Includes whispers, chat, and system messages.
 
 ### click
 
-Clicks the block in front of you
+Simulates a click to the block or entity in front of you
 
 **Usage**
 
-  ```click hold```
+  ```click left```
+
+  ```click left hold```
+
+  ```click right```
+
+  ```click right hold```
+
+  ```click right hold <mainHand/offHand/alternate>```
+
+  ```click right hold interval <ticks>```
+
+  ```click reach add <float>```
+
+  ```click hold forceRotation on/off```
+
+  ```click hold forceRotation <yaw> <pitch>```
 
   ```click stop```
-
-  ```click left```
 
 
 ### esp
@@ -1479,6 +1497,8 @@ Swaps the current controlling player to spectator mode.
 **Usage**
 
   ```swap```
+
+  ```swap force```
 
 
 ### spook
