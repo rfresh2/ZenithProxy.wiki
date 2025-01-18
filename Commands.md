@@ -339,6 +339,8 @@ This is disabled by default. No ZenithProxy users contribute or collect data, th
 
   ```database playtime on/off```
 
+  ```database time on/off```
+
 
 ### debug
 
