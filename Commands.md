@@ -1258,11 +1258,15 @@ Simulates a click to the block or entity in front of you
 
   ```click right hold interval <ticks>```
 
-  ```click reach add <float>```
+  ```click addedBlockReach <float>```
+
+  ```click addedEntityReach <float>```
 
   ```click hold forceRotation on/off```
 
   ```click hold forceRotation <yaw> <pitch>```
+
+  ```click hold sneak on/off```
 
   ```click stop```
 
@@ -1446,6 +1450,17 @@ Servers being switched to must have transfers enabled and be on an MC version >=
   ```switch list```
 
   ```switch <name>```
+
+
+### sessionTimeLimit
+
+Sends an in-game warning before you are kicked for reaching the 2b2t session time limit.
+
+**Usage**
+
+  ```sessionTimeLimit on/off```
+
+  ```sessionTimeLimit refresh```
 
 
 ### skin
