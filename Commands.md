@@ -89,6 +89,8 @@ If this is disabled, spectators only have access to a limited set of core comman
 
   ```spectator chat on/off```
 
+  ```spectator playerCamOnJoin on/off```
+
   ```spectator fullCommands on/off```
 
   ```spectator fullCommands slashCommands on/off```
@@ -128,6 +130,10 @@ Manages the list of players allowed to login.
 
 Whitelisted players are allowed to both control the account in-game and spectate.
 
+
+
+`autoAddZenithAccount` will add the MC account you have logged in Zenith with to the whitelist.
+
 **Aliases:** `wl`
 
 **Usage**
@@ -138,7 +144,7 @@ Whitelisted players are allowed to both control the account in-game and spectate
 
   ```whitelist clear```
 
-  ```whitelist autoAddClient on/off```
+  ```whitelist autoAddZenithAccount on/off```
 
 
 
@@ -362,21 +368,15 @@ Debug settings for features in testing or for use in development.
 
   ```debug packetLog filter <string>```
 
-  ```debug binaryNbtComponentSerializer on/off```
-
   ```debug kickDisconnect on/off```
 
   ```debug dc```
-
-  ```debug teleportResync on/off```
 
   ```debug ncpStrictInventory on/off```
 
   ```debug debugLogs on/off```
 
   ```debug chunkCacheFullbright on/off```
-
-  ```debug enforceSpawnSeq on/off```
 
 
 ### discord
@@ -1141,8 +1141,6 @@ AutoFishing will prevent you from being AFK kicked. It's recommended to disable 
 
   ```autoFish on/off```
 
-  ```autoFish castDelay <ticks>```
-
   ```autoFish rotation <yaw> <pitch>```
 
   ```autoFish rotation sync```
@@ -1273,7 +1271,7 @@ Simulates a click to the block or entity in front of you
 
 ### esp
 
-Manages the entity ESP module
+Renders the spectral effect around all entities
 
 **Usage**
 
@@ -1324,6 +1322,10 @@ Attacks entities near the player.
 
 Custom targets list: https://link.2b2t.vc/1
 
+
+
+Aggressive mobs are mobs that are actively targeting and attacking the player.
+
 **Aliases:** `ka`
 
 **Usage**
@@ -1349,8 +1351,6 @@ Custom targets list: https://link.2b2t.vc/1
   ```killAura targetCustom add/del <entityType>```
 
   ```killAura weaponSwitch on/off```
-
-  ```killAura range <number>```
 
 
 ### replay
