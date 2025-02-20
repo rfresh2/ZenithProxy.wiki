@@ -1248,6 +1248,8 @@ Simulates a click to the block or entity in front of you
 
   ```click left hold```
 
+  ```click left hold interval <ticks>```
+
   ```click right```
 
   ```click right hold```
@@ -1351,6 +1353,8 @@ Aggressive mobs are mobs that are actively targeting and attacking the player.
   ```killAura targetCustom add/del <entityType>```
 
   ```killAura weaponSwitch on/off```
+
+  ```killAura priority <none/nearest>```
 
 
 ### replay
