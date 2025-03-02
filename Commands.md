@@ -113,7 +113,7 @@ Prints the current status of ZenithProxy, the in-game player, and modules.
 
 ### update
 
-Restarts and updates the proxy software
+Restarts and updates ZenithProxy if `autoUpdate` is enabled
 
 **Aliases:** `restart` / `shutdown` / `reboot`
 
@@ -468,8 +468,6 @@ Configures the current AutoUpdater release channel.
 
 The release channel is a combination of a platform (java or linux) and a Minecraft protocol version.
 
-.
-
 **Aliases:** `release` / `releaseChannel`
 
 **Usage**
@@ -621,7 +619,7 @@ Transfers connected players to a destination MC server
 
 **Usage**
 
-  ```transfer```
+  ```transfer <address>```
 
 
 ### unsupported
@@ -644,7 +642,7 @@ All subcommands are only usable from the terminal.
 
   ```unsupported whitelist on/off```
 
-  ```unsupported verifyUsers on/off```
+  ```unsupported allowOfflinePlayers on/off```
 
   ```unsupported auth type offline```
 
@@ -922,7 +920,7 @@ Other limits do not disconnect players and instead cancel the actions.
 
 ### activeHours
 
-Set active hours for the proxy to automatically be logged in at.
+Set times for ZenithProxy to automatically connect at.
 
 
 
@@ -1050,7 +1048,7 @@ Example: If your coordinates are [500, 800], rangeFactor=10 will cancel if the c
 
 ### autoArmor
 
-Automatically equips the best armor in your inventory.
+Automatically equips the best armor in your inventory
 
 **Usage**
 
@@ -1116,7 +1114,7 @@ Settings non-exclusive to modes:
 
 ### autoEat
 
-Configures the AutoEat module
+Automatically eats food when health or hunger is below a set threshold.
 
 **Usage**
 
@@ -1131,7 +1129,7 @@ Configures the AutoEat module
 
 ### autoFish
 
-Configures the AutoFish module.
+Automatically fishes, both casting and reeling.
 
 
 
@@ -1161,7 +1159,7 @@ Can be enabled while at an XP farm to repair items in your inventory.
 
 ### autoReconnect
 
-Configures the AutoReconnect module
+Automatically reconnects the bot when it is disconnected.
 
 **Usage**
 
@@ -1173,10 +1171,6 @@ Configures the AutoReconnect module
 
 
 ### autoReply
-
-Configures the AutoReply module.
-
-
 
 Automatically replies to whispers with a custom message.
 
@@ -1202,7 +1196,7 @@ Automatically respawns the player after dying.
 
 ### autoTotem
 
-Automatically equips totems in the offhand
+Automatically equips a totem from the inventory to the offhand when the bot's health is below a set threshold.
 
 **Usage**
 
@@ -1282,11 +1276,7 @@ Renders the spectral effect around all entities
 
 ### extraChat
 
-Configures the ExtraChat module.
-
-
-
-Allows hiding types of messages in-game or in the terminal chat log.
+Hide certain types of messages in-game or in the terminal chat log.
 
 **Usage**
 
@@ -1305,7 +1295,7 @@ Allows hiding types of messages in-game or in the terminal chat log.
 
 ### ignore
 
-Hides chat and death messages and notifications for a configured list of players.
+Hides chat and death messages and notifications from a configured list of players.
 
 **Usage**
 
@@ -1432,7 +1422,7 @@ Sends a message in-game.
 
 **Usage**
 
-  ```sendMessage```
+  ```sendMessage <message>```
 
 
 ### switch
@@ -1477,7 +1467,7 @@ This is only client-side and only affects how you see yourself.
 
 **Usage**
 
-  ```skin```
+  ```skin <playerName>```
 
 
 ### spammer
