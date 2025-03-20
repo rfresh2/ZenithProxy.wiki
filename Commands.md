@@ -1198,6 +1198,19 @@ Can be enabled while at an XP farm to repair items in your inventory.
   ```autoMend on/off```
 
 
+### autoOmen
+
+Automatically drinks Bad Omen potions in the inventory.
+
+
+
+Useful for raid farms on MC 1.21+ servers.
+
+**Usage**
+
+  ```autoOmen on/off```
+
+
 ### autoReconnect
 
 Automatically reconnects the bot when it is disconnected.
@@ -1427,6 +1440,23 @@ Additional recording modes can be configured in the `visualRange` command.
   ```replay autoRecord mode <off/proxyConnected/playerConnected/health>```
 
   ```replay autoRecord health <integer>```
+
+
+### requeue
+
+Cancels KeepAlive packets until the client is kicked to 2b2t's queue.
+
+
+
+This should kick you to the start of the queue, similar to a reconnect queue skip.
+
+
+
+Can be useful for resetting player state without having to do a full reconnect
+
+**Usage**
+
+  ```requeue```
 
 
 ### respawn
