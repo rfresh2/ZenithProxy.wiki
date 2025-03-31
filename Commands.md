@@ -539,7 +539,7 @@ The `proxyIP` is the IP players should connect to. This is purely informational.
 
 
 
-The `bind` argument changes the port ZenithProxy listens on..
+The `port` argument changes the port the ZenithProxy MC server listens on
 
 
 
@@ -683,6 +683,8 @@ All subcommands are only usable from the terminal.
 
   ```unsupported whitelist on/off```
 
+  ```unsupported spectatorWhitelist on/off```
+
   ```unsupported allowOfflinePlayers on/off```
 
   ```unsupported auth type offline```
@@ -763,6 +765,8 @@ Configures various discord notifications regarding player and proxy connections,
   ```discordNotifications spectatorDisconnect mention on/off```
 
   ```discordNotifications nonWhitelistedConnect mention on/off```
+
+  ```discordNotifications mcVersionMismatchWarning on/off```
 
 
 ### inventory
@@ -1401,6 +1405,37 @@ Aggressive mobs are mobs that are actively targeting and attacking the player.
   ```killAura priority <none/nearest>```
 
 
+### rateLimiter
+
+Limits how often players are allowed to attempt logins and send packets.
+
+
+
+The rate limit is counted as the number of seconds between logins allowed.
+
+The login rate limit is per IP address.
+
+
+
+The packet rate limiter is counted per connection.
+
+Packets received are counted in a configurable interval of seconds.
+
+If more packets than the rateLimit are received in that interval, the player is disconnected.
+
+**Usage**
+
+  ```rateLimiter login on/off```
+
+  ```rateLimiter login rateLimit <seconds>```
+
+  ```rateLimiter packet on/off```
+
+  ```rateLimiter packet interval <seconds>```
+
+  ```rateLimiter packet rateLimit <int>```
+
+
 ### replay
 
 Captures a ReplayMod recording.
@@ -1489,7 +1524,7 @@ Note that many other modules can change the player's rotation after this command
 
 Sends a message in-game.
 
-**Aliases:** `say` / `msg` / `m`
+**Aliases:** `say` / `m`
 
 **Usage**
 
