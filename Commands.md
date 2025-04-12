@@ -134,6 +134,10 @@ Whitelisted players are allowed to both control the account in-game and spectate
 
 `autoAddZenithAccount` will add the MC account you have logged in Zenith with to the whitelist.
 
+
+
+Blacklist is only used and shown if the whitelist or spectator whitelist is disabled (see the `unsupported` command`)
+
 **Aliases:** `wl`
 
 **Usage**
@@ -145,6 +149,10 @@ Whitelisted players are allowed to both control the account in-game and spectate
   ```whitelist clear```
 
   ```whitelist autoAddZenithAccount on/off```
+
+  ```whitelist blacklist add/del <player>```
+
+  ```whitelist blacklist clear```
 
 
 
@@ -488,6 +496,29 @@ Kicks all players or a specific player. Only usable by account owners.
   ```kick <player>```
 
 
+### plugins
+
+[BETA]
+
+
+
+Configures the ZenithProxy plugin manager.
+
+
+
+Plugins are user-created add-ons that add modules and commands.
+
+
+
+Plugins are only supported on the `java` release channel.
+
+**Usage**
+
+  ```plugins on/off```
+
+  ```plugins list```
+
+
 ### reconnect
 
 Disconnect and reconnects from the destination MC server.
@@ -790,6 +821,15 @@ Show and interact with the player's inventory
   ```inventory drop stack <slot>```
 
 
+### license
+
+Displays the software license and information about your legal rights
+
+**Usage**
+
+  ```license```
+
+
 ### map
 
 Generate and render map images.
@@ -961,6 +1001,8 @@ Other limits do not disconnect players and instead cancel the actions.
   ```actionLimiter allowBookSigning on/off```
 
   ```actionLimiter allowChat on/off```
+
+  ```actionLimiter allowServerCommands on/off```
 
 
 ### activeHours
@@ -1323,13 +1365,75 @@ Simulates a click to the block or entity in front of you
   ```click stop```
 
 
-### esp
+### coordObf
 
-Renders the spectral effect around all entities
+[BETA]
+
+
+
+Obfuscates actual coordinates to players and spectators.
+
+
+
+Designed specifically for 2b2t, to let players you don't trust to visit your base/stash
+
+
+
+How it works:
+
+* For each player, a chunk coordinate offset is generated
+
+* Packets that contain coordinates are modified with that offset
+
+* Respawns/server switches will regenerate the offset or disconnect the player
+
+* Various exploits like bedrock patterns, eye of ender triangulation, and beehive data are blocked
+
+
+
+It is highly recommended to use this in conjunction with the `actionLimiter` module
+
+
+
+You should avoid allowing players to travel or respawn to 0,0, visit the worldborder, or any other known landmarks
+
+to avoid leaking the offset.
+
+
+
+There are multiple modes for how the offset is generated. Random is recommended as it reduces the likelihood
+
+and impact of the offset being discovered.
 
 **Usage**
 
-  ```esp on/off```
+  ```coordObf on/off```
+
+  ```coordObf mode <random/constant/atLocation>```
+
+  ```coordObf regenOnTpMinDistance <blocks>```
+
+  ```coordObf randomBound <chunks>```
+
+  ```coordObf randomMinOffset <blocks>```
+
+  ```coordObf randomMinSpawnDistance <blocks>```
+
+  ```coordObf constantOffset <x> <z>```
+
+  ```coordObf constantOffsetNetherTranslate on/off```
+
+  ```coordObf constantOffsetMinSpawnDistance <blocks>```
+
+  ```coordObf atLocation <x> <z>```
+
+  ```coordObf obfuscateBedrock on/off```
+
+  ```coordObf obfuscateBiomes on/off```
+
+  ```coordObf obfuscateLighting on/off```
+
+  ```coordObf validateSetup on/off```
 
 
 ### extraChat
@@ -1403,6 +1507,62 @@ Aggressive mobs are mobs that are actively targeting and attacking the player.
   ```killAura weaponSwitch on/off```
 
   ```killAura priority <none/nearest>```
+
+
+### pathfinder
+
+Baritone pathfinder
+
+**Aliases:** `path` / `b`
+
+**Usage**
+
+  ```pathfinder goto <x> <z>```
+
+  ```pathfinder goto <x> <y> <z>```
+
+  ```pathfinder stop```
+
+  ```pathfinder follow```
+
+  ```pathfinder follow <playerName>```
+
+  ```pathfinder thisway <blocks>```
+
+  ```pathfinder getTo <block>```
+
+  ```pathfinder mine <block>```
+
+  ```pathfinder click <left/right> <x> <y> <z>```
+
+  ```pathfinder click <left/right> entity <type>```
+
+  ```pathfinder status```
+
+  ```pathfinder settings```
+
+
+### pearlLoader
+
+Loads player's pearls.
+
+
+
+Positions must be of interactable blocks like levers, buttons, trapdoors, etc.
+
+
+
+They should be unobstructed and reachable.
+
+**Usage**
+
+  ```pearlLoader add <id> <x> <y> <z>```
+
+  ```pearlLoader del <id>```
+
+  ```pearlLoader load <id>```
+
+  ```pearlLoader list```
 
 
 ### rateLimiter
@@ -1646,6 +1806,37 @@ Sends alerts when players join or leave
   ```stalk add/del <player>```
 
 
+### spawnPatrol
+
+Patrols spawn and paths to any player it finds, killing them if you have kill aura enabled.
+
+**Usage**
+
+  ```spawnPatrol on/off```
+
+  ```spawnPatrol goal <x> <y> <z>```
+
+  ```spawnPatrol targetOnlyNakeds on/off```
+
+  ```spawnPatrol stickyTargeting on/off```
+
+  ```spawnPatrol targetAttackers on/off```
+
+  ```spawnPatrol nether on/off```
+
+  ```spawnPatrol stuckKill on/off```
+
+  ```spawnPatrol stuckKill seconds <seconds>```
+
+  ```spawnPatrol stuckKill minDist <blocks>```
+
+  ```spawnPatrol stuckKill antiStuck on/off```
+
+  ```spawnPatrol ignore add/del <player>```
+
+  ```spawnPatrol ignore list```
+
+
 ### via
 
 Configure the integrated ViaVersion module.
@@ -1732,17 +1923,9 @@ Randomly moves the player around in the world
 
   ```wander on/off```
 
-  ```wander turn on/off```
+  ```wander radius <blocks>```
 
-  ```wander turn delay <seconds>```
-
-  ```wander jump on/off```
-
-  ```wander jump delay <seconds>```
-
-  ```wander jump inWater on/off```
-
-  ```wander sneak on/off```
+  ```wander minRadius <blocks```
 
 
 
