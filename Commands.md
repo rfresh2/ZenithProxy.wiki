@@ -1004,6 +1004,8 @@ Other limits do not disconnect players and instead cancel the actions.
 
   ```actionLimiter allowServerCommands on/off```
 
+  ```actionLimiter allowRespawn on/off```
+
 
 ### activeHours
 
