@@ -1435,6 +1435,8 @@ and impact of the offset being discovered.
 
   ```coordObf obfuscateLighting on/off```
 
+  ```coordObf eyeOfEnderDisconnect on/off```
+
   ```coordObf validateSetup on/off```
 
 
