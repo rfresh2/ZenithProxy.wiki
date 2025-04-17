@@ -1838,6 +1838,10 @@ Patrols spawn and paths to any player it finds, killing them if you have kill au
 
   ```spawnPatrol ignore add/del <player>```
 
+  ```spawnPatrol ignore addAll <player1,player2,...>```
+
+  ```spawnPatrol ignore clear```
+
   ```spawnPatrol ignore list```
 
 
