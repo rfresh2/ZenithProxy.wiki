@@ -380,8 +380,6 @@ Debug settings for features in testing or for use in development.
 
   ```debug dc```
 
-  ```debug ncpStrictInventory on/off```
-
   ```debug debugLogs on/off```
 
   ```debug chunkCacheFullbright on/off```
@@ -819,6 +817,12 @@ Show and interact with the player's inventory
   ```inventory drop <slot>```
 
   ```inventory drop stack <slot>```
+
+  ```inventory close```
+
+  ```inventory withdraw```
+
+  ```inventory deposit```
 
 
 ### license
