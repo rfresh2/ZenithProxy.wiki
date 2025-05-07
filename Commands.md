@@ -335,6 +335,20 @@ This is disabled by default. No ZenithProxy users contribute or collect data, th
 
   ```database on/off```
 
+  ```database host <host>```
+
+  ```database port <port>```
+
+  ```database username <username>```
+
+  ```database password <password>```
+
+  ```database redis address <address>```
+
+  ```database redis username <username>```
+
+  ```database redis password <password>```
+
   ```database queueWait on/off```
 
   ```database queueLength on/off```
