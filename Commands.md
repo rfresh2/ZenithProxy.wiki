@@ -1576,6 +1576,8 @@ Positions must be of interactable blocks like levers, buttons, trapdoors, etc.
 
 They should be unobstructed and reachable.
 
+**Aliases:** `pl`
+
 **Usage**
 
   ```pearlLoader add <id> <x> <y> <z>```
