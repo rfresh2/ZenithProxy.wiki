@@ -1,8 +1,8 @@
 ZenithProxy plugins allow users to add custom modules and commands.
 
-# Installing Plugins
-
 Plugins are only supported on the `java` ZenithProxy release channel (i.e. not `linux`).
+
+# Installing Plugins
 
 Place plugin jars in the `plugins` folder inside the same folder as the ZenithProxy launcher.
 
