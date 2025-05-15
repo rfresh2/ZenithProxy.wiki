@@ -1,4 +1,4 @@
-Plugins allow users to add custom modules and commands.
+ZenithProxy plugins allow users to add custom modules and commands.
 
 # Installing Plugins
 
@@ -10,9 +10,7 @@ Restart ZenithProxy to load plugins. Loading plugins after launch or hot reloadi
 
 # Where to Find Plugins
 
-Discord forum: https://discord.com/channels/1127460556710883391/1369081651564515358
-
-In my discord server: https://discord.gg/nJZrSaRKtb
+#plugins channel in my discord server: https://discord.gg/nJZrSaRKtb
 
 # Creating Plugins
 
