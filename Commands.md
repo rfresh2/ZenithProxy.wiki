@@ -398,6 +398,8 @@ Debug settings for features in testing or for use in development.
 
   ```debug chunkCacheFullbright on/off```
 
+  ```debug defaultClientRenderDistance <int>```
+
 
 ### discord
 
@@ -446,6 +448,8 @@ Configures whether the discord bot's messages should display coordinates. Only u
 Manage the friend list.
 
 Friends change behavior for various modules like VisualRange, KillAura, and AutoDisconnect
+
+**Aliases:** `f`
 
 **Usage**
 
@@ -1476,6 +1480,8 @@ Hide certain types of messages in-game or in the terminal chat log.
 
   ```extraChat logChatMessages on/off```
 
+  ```extraChat logQueueMessages on/off```
+
 
 ### ignore
 
@@ -1558,6 +1564,10 @@ Baritone pathfinder
   ```pathfinder click <left/right> <x> <y> <z>```
 
   ```pathfinder click <left/right> entity <type>```
+
+  ```pathfinder pickup```
+
+  ```pathfinder pickup <item>```
 
   ```pathfinder status```
 
@@ -1745,6 +1755,12 @@ Sends an in-game warning before you are kicked for reaching the 2b2t session tim
   ```sessionTimeLimit on/off```
 
   ```sessionTimeLimit refresh```
+
+  ```sessionTimeLimit ingame on/off```
+
+  ```sessionTimeLimit discord on/off```
+
+  ```sessionTimeLimit discord mention on/off```
 
 
 ### skin
