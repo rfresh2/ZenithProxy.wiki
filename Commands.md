@@ -818,7 +818,7 @@ Configures various discord notifications regarding player and proxy connections,
 
 ### inventory
 
-Show and interact with the player's inventory
+Show and interact with the player's inventory or containers.
 
 **Aliases:** `inv`
 
@@ -841,6 +841,18 @@ Show and interact with the player's inventory
   ```inventory withdraw```
 
   ```inventory deposit```
+
+  ```inventory click <left/right> <slot>```
+
+  ```inventory button <buttonId>```
+
+  ```inventory actionDelayTicks <ticks>```
+
+  ```inventory ncpStrict on/off```
+
+  ```inventory autoCloseOpenContainers on/off```
+
+  ```inventory autoCloseOpenContainers delaySeconds <seconds>```
 
 
 ### license
@@ -1480,7 +1492,7 @@ Hide certain types of messages in-game or in the terminal chat log.
 
   ```extraChat logChatMessages on/off```
 
-  ```extraChat logQueueMessages on/off```
+  ```extraChat logOnlyQueuePositionUpdates on/off```
 
 
 ### ignore
