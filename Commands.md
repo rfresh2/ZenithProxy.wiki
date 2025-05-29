@@ -1971,17 +1971,4 @@ To add players to the friends list see the `friends` command.
   ```visualRange replayRecording cooldown <minutes>```
 
 
-### wander
-
-Randomly moves the player around in the world
-
-**Usage**
-
-  ```wander on/off```
-
-  ```wander radius <blocks>```
-
-  ```wander minRadius <blocks```
-
-
 
