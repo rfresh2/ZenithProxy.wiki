@@ -208,6 +208,10 @@ If this still fails, try one of the alternate auth types.
 
   ```auth chatSigning on/off```
 
+  ```auth chatSigning force on/off```
+
+  ```auth chatSigning whispers on/off```
+
 
 ### autoUpdate
 
@@ -267,6 +271,53 @@ Discord message replies will be sent as whispers in-game
   ```chatRelay ignoreQueue on/off```
 
   ```chatRelay sendMessages on/off```
+
+
+### chatSchema
+
+Configure how ZenithProxy parses public chats and whispers.
+
+
+
+Correct schemas are needed for chat relay and chat based features to work correctly.
+
+
+
+Schemas have the following special tokens:
+
+* $s -> Chat/whisper sender, player name
+
+* $r -> Whisper receiver, player name
+
+* $m -> Message, text content of the chat/whisper
+
+* $w -> Wildcard, any varying text, e.g. a role prefix `[ADMIN] rfresh2: test message`
+
+
+
+Example 2b2t chat schema:
+
+* public chat: `<$s> $m`
+
+* whisper inbound: `$s whispers: $m`
+
+* whisper outbound: `to $r: $m`
+
+
+
+You can configure different schemas for different servers based on the server address.
+
+
+
+Server address is without port, e.g. `connect.2b2t.org` or `192.168.0.5`
+
+**Usage**
+
+  ```chatSchema set <publicChat/whisperInbound/whisperOutbound> <serverAddress> <schema>```
+
+  ```chatSchema preset <serverAddress> <2b2t/essentials>```
+
+  ```chatSchema del <serverAddress>```
 
 
 ### clientConnection
@@ -1957,6 +2008,8 @@ To add players to the friends list see the `friends` command.
   ```visualRange enter whisper message <message>```
 
   ```visualRange enter whisper cooldown <seconds>```
+
+  ```visualRange enter whisper command <command>```
 
   ```visualRange leave on/off```
 
