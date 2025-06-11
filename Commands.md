@@ -319,6 +319,8 @@ Server address is without port, e.g. `connect.2b2t.org` or `192.168.0.5`
 
   ```chatSchema del <serverAddress>```
 
+  ```chatSchema list```
+
 
 ### clientConnection
 
@@ -1545,6 +1547,8 @@ Hide certain types of messages in-game or in the terminal chat log.
 
   ```extraChat logOnlyQueuePositionUpdates on/off```
 
+  ```extraChat whisperCommand <command>```
+
 
 ### ignore
 
@@ -1918,6 +1922,8 @@ Patrols spawn and paths to any player it finds, killing them if you have kill au
   ```spawnPatrol on/off```
 
   ```spawnPatrol goal <x> <y> <z>```
+
+  ```spawnPatrol maxPatrolRange <blocks>```
 
   ```spawnPatrol targetOnlyNakeds on/off```
 
