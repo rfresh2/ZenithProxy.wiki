@@ -1665,6 +1665,8 @@ They should be unobstructed and reachable.
 
   ```pearlLoader list```
 
+  ```pearlLoader returnToStartPos on/off```
+
 
 ### rateLimiter
 
