@@ -454,15 +454,6 @@ Debug settings for features in testing or for use in development.
   ```debug defaultClientRenderDistance <int>```
 
 
-### deprecationWarning
-
-Configures the ZenithProxy deprecation warning notifications
-
-**Usage**
-
-  ```deprecationWarning on/off```
-
-
 ### discord
 
 Manages the Discord bot's configuration.
