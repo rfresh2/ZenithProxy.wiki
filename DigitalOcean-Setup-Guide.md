@@ -11,13 +11,9 @@ Select New York (any datacenter) for lowest ping to 2b2t and best connection rel
 
 ## Setup Authentication
 
-I recommend SSH keys if you are familiar with them. Otherwise, set a password.
+Set a password, or an SSH key if you are familiar with them
 
-![Authentication](https://github.com/rfresh2/ZenithProxy/assets/89827146/0dd64119-3b4f-4b05-a89d-726d059a71cc)
-
-There are instructions for how to setup SSH keys if you click the "Add SSH Key" button
-
-![SSH key setup](https://github.com/rfresh2/ZenithProxy/assets/89827146/64d4ff9d-6858-4e0b-9693-5d2686215312)
+![Authentication](https://github.com/user-attachments/assets/bbf79b46-97c1-4a03-b538-11608ec5d74a)
 
 ## Click Advanced Options
 ![Click Advanced Options](https://github.com/rfresh2/ZenithProxy/assets/89827146/c15f29d4-73b5-46aa-aea7-b7328a3a0656)
@@ -52,6 +48,10 @@ Open the terminal and type:
 `ssh root@<IP>`
 
 ![SSH example](https://github.com/rfresh2/ZenithProxy/assets/89827146/09133dd4-7e9b-4be1-b1ee-8dd4dcce9cc6)
+
+After, it will prompt you for a password if one is set.
+
+If so, type the password and press enter. The password input is hidden while you are typing.
 
 ## Setup and Launch ZenithProxy
 
