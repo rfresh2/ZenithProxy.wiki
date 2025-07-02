@@ -454,15 +454,6 @@ Debug settings for features in testing or for use in development.
   ```debug defaultClientRenderDistance <int>```
 
 
-### deprecationWarning
-
-Configures the ZenithProxy deprecation warning notifications
-
-**Usage**
-
-  ```deprecationWarning on/off```
-
-
 ### discord
 
 Manages the Discord bot's configuration.
@@ -652,6 +643,10 @@ The `port` argument changes the port the ZenithProxy MC server listens on
 
 
 
+`upnp` will try to open the port to the public internet, useful for self-hosting on a home network
+
+
+
 The `ping` arguments configure the server list ping response ZenithProxy sends to players.
 
 `onlinePlayers` = MC profiles of players
@@ -673,6 +668,8 @@ The `timeout` arguments configures how long until players are kicked due no pack
   ```serverConnection proxyIP <ip>```
 
   ```serverConnection port <port>```
+
+  ```serverConnection upnp on/off```
 
   ```serverConnection ping on/off```
 
@@ -1528,6 +1525,8 @@ and impact of the offset being discovered.
   ```coordObf obfuscateBedrock on/off```
 
   ```coordObf obfuscateBiomes on/off```
+
+  ```coordObf obfuscateBiomesKey <biomeId>```
 
   ```coordObf obfuscateLighting on/off```
 
