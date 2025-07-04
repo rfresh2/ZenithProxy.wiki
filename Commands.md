@@ -1508,11 +1508,11 @@ and impact of the offset being discovered.
 
   ```coordObf regenOnTpMinDistance <blocks>```
 
-  ```coordObf randomBound <chunks>```
+  ```coordObf randomMinDistanceFromSelf <blocks>```
 
-  ```coordObf randomMinOffset <blocks>```
+  ```coordObf randomMinDistanceFromSpawn <blocks>```
 
-  ```coordObf randomMinSpawnDistance <blocks>```
+  ```coordObf randomMaxDistanceFromSpawn <blocks>```
 
   ```coordObf constantOffset <x> <z>```
 
