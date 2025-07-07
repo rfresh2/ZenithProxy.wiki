@@ -1640,6 +1640,8 @@ Baritone pathfinder
 
   ```pathfinder click <left/right> entity <type>```
 
+  ```pathfinder break <x> <y> <z>```
+
   ```pathfinder pickup```
 
   ```pathfinder pickup <item>```
