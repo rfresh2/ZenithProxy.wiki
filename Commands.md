@@ -1048,6 +1048,31 @@ Prints the current MC server's player list
   ```tablist header```
 
 
+### waypoints
+
+Save and manage waypoints.
+
+
+
+Waypoints can be used as pathfinder goals:
+
+`b goto <waypointId>`
+
+`b click <left/right> <waypointId>`
+
+**Usage**
+
+  ```waypoints add <id> <x> <y> <z>```
+
+  ```waypoints add <id> <dimension> <x> <y> <z>```
+
+  ```waypoints del <id>```
+
+  ```waypoints clear```
+
+  ```waypoints list```
+
+
 
 ## Module Commands
 
@@ -1457,6 +1482,8 @@ Simulates a click to the block or entity in front of you
 
   ```click hold sneak on/off```
 
+  ```click hold target <any/none/entity/block>```
+
   ```click stop```
 
 
@@ -1624,6 +1651,8 @@ Baritone pathfinder
 
   ```pathfinder goto <x> <y> <z>```
 
+  ```pathfinder goto <waypointId>```
+
   ```pathfinder stop```
 
   ```pathfinder follow```
@@ -1637,6 +1666,8 @@ Baritone pathfinder
   ```pathfinder mine <block>```
 
   ```pathfinder click <left/right> <x> <y> <z>```
+
+  ```pathfinder click <left/right> <waypointId>```
 
   ```pathfinder click <left/right> entity <type>```
 
