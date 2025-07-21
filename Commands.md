@@ -1124,6 +1124,14 @@ Other limits do not disconnect players and instead cancel the actions.
 
   ```actionLimiter allowRespawn on/off```
 
+  ```actionLimiter itemsBlacklist on/off```
+
+  ```actionLimiter itemsBlacklist add/del <item>```
+
+  ```actionLimiter itemsBlacklist clear```
+
+  ```actionLimiter itemsBlacklist list```
+
 
 ### activeHours
 
@@ -1311,6 +1319,8 @@ Settings non-exclusive to modes:
   ```autoDisconnect unknownPlayer on/off```
 
   ```autoDisconnect totemPop on/off```
+
+  ```autoDisconnect totemPop minTotemsRemaining <count>```
 
   ```autoDisconnect whilePlayerConnected on/off```
 
@@ -1676,6 +1686,8 @@ Baritone pathfinder
   ```pathfinder pickup```
 
   ```pathfinder pickup <item>```
+
+  ```pathfinder clearArea <pos1> <pos2>```
 
   ```pathfinder status```
 
