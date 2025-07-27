@@ -1001,6 +1001,8 @@ The list of queue positions to send the warnings can be configured, each with an
 
   ```queueWarning clear```
 
+  ```queueWarning add <position>```
+
   ```queueWarning add <position> mention```
 
   ```queueWarning del <position>```
@@ -1168,6 +1170,8 @@ If Queue ETA calc is disabled, connects will occur exactly at the set times inst
   ```activeHours whilePlayerConnected on/off```
 
   ```activeHours queueEtaCalc on/off```
+
+  ```activeHours fullSessionUntilNextDisconnect on/off```
 
 
 ### antiAFK
@@ -1878,11 +1882,23 @@ Sends an in-game warning before you are kicked for reaching the 2b2t session tim
 
   ```sessionTimeLimit refresh```
 
-  ```sessionTimeLimit ingame on/off```
+  ```sessionTimeLimit ingame list```
 
-  ```sessionTimeLimit discord on/off```
+  ```sessionTimeLimit ingame add <minutes>```
 
-  ```sessionTimeLimit discord mention on/off```
+  ```sessionTimeLimit ingame del <minutes>```
+
+  ```sessionTimeLimit ingame clear```
+
+  ```sessionTimeLimit discord list```
+
+  ```sessionTimeLimit discord add <minutes>```
+
+  ```sessionTimeLimit discord add <minutes> mention```
+
+  ```sessionTimeLimit discord del <minutes>```
+
+  ```sessionTimeLimit discord clear```
 
 
 ### skin
