@@ -1347,6 +1347,8 @@ Automatically eats food when health or hunger is below a set threshold.
 
   ```autoEat warning on/off```
 
+  ```autoEat allowUnsafeFood on/off```
+
 
 ### autoFish
 
@@ -1686,6 +1688,8 @@ Baritone pathfinder
   ```pathfinder click <left/right> entity <type>```
 
   ```pathfinder break <x> <y> <z>```
+
+  ```pathfinder place <x> <y> <z> <item>```
 
   ```pathfinder pickup```
 
