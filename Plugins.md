@@ -2,7 +2,7 @@ ZenithProxy plugins allow users to add custom modules and commands.
 
 Plugins are only supported on the `java` ZenithProxy release channel (i.e. not `linux`).
 
-Channel change command example: `channel set java 1.21.0`
+Channel change command example: `channel set java 1.21.4`
 
 # Installing Plugins
 
