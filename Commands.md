@@ -984,6 +984,12 @@ Gets the current 2b2t queue length and wait ETA
 
   ```queueStatus refresh```
 
+  ```queueStatus refresh interval <minutes>```
+
+  ```queueStatus refresh eta on/off```
+
+  ```queueStatus refresh whileNotOn2b2t on/off```
+
 
 ### queueWarning
 
@@ -1216,9 +1222,11 @@ For delay settings, 1 tick = 50ms
 
   ```antiAFK jump onlyInWater on/off```
 
-  ```antiAFK jump delay <int>```
+  ```antiAFK jump delay <ticks>```
 
   ```antiAFK sneak on/off```
+
+  ```antiAFK sneak delay <ticks>```
 
 
 ### antiKick
@@ -1391,6 +1399,10 @@ Useful for raid farms on MC 1.21+ servers.
 **Usage**
 
   ```autoOmen on/off```
+
+  ```autoOmen whileRaidActive on/off```
+
+  ```autoOmen whileOmenActive on/off```
 
 
 ### autoReconnect
