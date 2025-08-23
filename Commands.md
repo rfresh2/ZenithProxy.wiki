@@ -79,6 +79,8 @@ If this is disabled, spectators only have access to a limited set of core comman
 
   ```spectator whitelist add/del <player>```
 
+  ```spectator whitelist addAll <player 1>,<player 2>...```
+
   ```spectator whitelist list```
 
   ```spectator whitelist clear```
@@ -143,6 +145,8 @@ Blacklist is only used and shown if the whitelist or spectator whitelist is disa
 **Usage**
 
   ```whitelist add/del <player>```
+
+  ```whitelist addAll <player 1>,<player 2>...```
 
   ```whitelist list```
 
@@ -369,6 +373,8 @@ Configures ZenithProxy command prefixes and settings.
 
   ```commandConfig ingame slashCommands replaceServerCommands on/off```
 
+  ```commandConfig ingame slashCommands suggestions on/off```
+
   ```commandConfig ingame prefix <string>```
 
   ```commandConfig ingame allowWhitelistedToUseAccountOwnerCommands on/off```
@@ -480,6 +486,8 @@ The relay is configured using the `chatRelay` command
 
   ```discord manageDescription on/off```
 
+  ```discord managePresence on/off```
+
   ```discord showNonWhitelistIP on/off```
 
   ```discord ignoreOtherBots on/off```
@@ -507,6 +515,8 @@ Friends change behavior for various modules like VisualRange, KillAura, and Auto
 **Usage**
 
   ```friend add/del <player>```
+
+  ```friend addAll <player 1>,<player 2>...```
 
   ```friend list```
 
@@ -1136,6 +1146,8 @@ Other limits do not disconnect players and instead cancel the actions.
 
   ```actionLimiter itemsBlacklist add/del <item>```
 
+  ```actionLimiter itemsBlacklist addAll <item 1>,<item 2>...```
+
   ```actionLimiter itemsBlacklist clear```
 
   ```actionLimiter itemsBlacklist list```
@@ -1621,6 +1633,8 @@ Hides chat and death messages and notifications from a configured list of player
 
   ```ignore add/del <player>```
 
+  ```ignore addAll <player 1>,<player 2>...```
+
   ```ignore list```
 
   ```ignore clear```
@@ -1881,6 +1895,8 @@ Servers being switched to must have transfers enabled and be on an MC version >=
 
 **Usage**
 
+  ```switch```
+
   ```switch register <name> <address> <port>```
 
   ```switch list```
@@ -1934,6 +1950,10 @@ This is only client-side and only affects how you see yourself.
 
 Spams messages or whispers in-game. Use with caution, this can and will get you muted.
 
+
+
+To add messages in bulk, use the `addAll` subcommand. Each message is delimited by the `,,` characters.
+
 **Aliases:** `spam`
 
 **Usage**
@@ -1957,6 +1977,8 @@ Spams messages or whispers in-game. Use with caution, this can and will get you 
   ```spammer add <message>```
 
   ```spammer addAt <index> <message>```
+
+  ```spammer addAll <message 1>,,<message 2>...```
 
   ```spammer del <index>```
 
