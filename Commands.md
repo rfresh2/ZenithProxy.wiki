@@ -701,6 +701,8 @@ The `timeout` arguments configures how long until players are kicked due no pack
 
   ```serverConnection autoConnectOnLogin on/off```
 
+  ```serverConnection updateServerIcon on/off```
+
 
 ### spectatorEntity
 
@@ -1599,6 +1601,8 @@ and impact of the offset being discovered.
 
   ```coordObf eyeOfEnderDisconnect on/off```
 
+  ```coordObf blockOffsetsDisconnect on/off```
+
   ```coordObf validateSetup on/off```
 
 
@@ -1617,6 +1621,10 @@ Hide certain types of messages in-game or in the terminal chat log.
   ```extraChat hideDeathMessages on/off```
 
   ```extraChat showConnectionMessages on/off```
+
+  ```extraChat insertClickableLinks on/off```
+
+  ```extraChat hide2b2tActionBarText on/off```
 
   ```extraChat logChatMessages on/off```
 
@@ -1677,6 +1685,8 @@ Aggressive mobs are mobs that are actively targeting and attacking the player.
   ```killAura targetCustom add/del <entityType>```
 
   ```killAura weaponSwitch on/off```
+
+  ```killAura raycast on/off```
 
   ```killAura priority <none/nearest>```
 
