@@ -1814,7 +1814,7 @@ A `maxRecordingTime` of 0 means there is no limit, however, recording are always
 
 
 
-`autoStart` will automatically start a new recording when the proxy connects.
+`autoRecord mode <mode` can automatically record while certain conditions are met.
 
 
 
