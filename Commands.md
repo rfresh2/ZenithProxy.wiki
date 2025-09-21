@@ -459,6 +459,8 @@ Debug settings for features in testing or for use in development.
 
   ```debug defaultClientRenderDistance <int>```
 
+  ```debug lockFile on/off```
+
 
 ### discord
 
@@ -596,6 +598,10 @@ Plugins are only supported on the `java` release channel.
   ```plugins on/off```
 
   ```plugins list```
+
+  ```plugins download <url>```
+
+  ```plugins remove <pluginId>```
 
 
 ### reconnect
@@ -1355,6 +1361,47 @@ Settings non-exclusive to modes:
   ```autoDisconnect cancelAutoReconnect on/off```
 
 
+### autoDrop
+
+Automatically drop items in player inventory.
+
+
+
+Dropping can be configured based on modes:
+
+
+
+    * `all`: any item
+
+    * `whitelist`: only added items
+
+    * `blacklist`: any item not added
+
+**Usage**
+
+  ```autoDrop on/off```
+
+  ```autoDrop mode <all/whitelist/blacklist>```
+
+  ```autoDrop add/del <item>```
+
+  ```autoDrop addAll <item1>,<item2>,...```
+
+  ```autoDrop list```
+
+  ```autoDrop clear```
+
+  ```autoDrop delay <ticks>```
+
+  ```autoDrop dropStack on/off```
+
+  ```autoDrop rotation on/off```
+
+  ```autoDrop rotation sync```
+
+  ```autoDrop rotation <yaw> <pitch>```
+
+
 ### autoEat
 
 Automatically eats food when health or hunger is below a set threshold.
@@ -1502,11 +1549,15 @@ Simulates a click to the block or entity in front of you
 
   ```click left```
 
+  ```click left target <any/none/entity/block>```
+
   ```click left hold```
 
   ```click left hold interval <ticks>```
 
   ```click right```
+
+  ```click right target <any/none/entity/block>```
 
   ```click right hold```
 
@@ -1835,6 +1886,8 @@ Additional recording modes can be configured in the `visualRange` command.
   ```replay autoRecord mode <off/proxyConnected/playerConnected/health>```
 
   ```replay autoRecord health <integer>```
+
+  ```replay featureFlags on/off```
 
 
 ### requeue
