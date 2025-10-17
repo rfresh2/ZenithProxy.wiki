@@ -709,6 +709,8 @@ The `timeout` arguments configures how long until players are kicked due no pack
 
   ```serverConnection updateServerIcon on/off```
 
+  ```serverConnection chatSigning mode <disguised/passthrough/system>```
+
 
 ### spectatorEntity
 
@@ -1180,8 +1182,6 @@ If Queue ETA calc is disabled, connects will occur exactly at the set times inst
  Time zone Ids ("TZ Identifier" column): https://w.wiki/A2fd
 
  Time format: hh:mm, Examples: 1:42, 14:42, 14:01
-
-**Aliases:** `schedule`
 
 **Usage**
 
@@ -2083,6 +2083,31 @@ Sends alerts when players join or leave
   ```stalk list```
 
   ```stalk add/del <player>```
+
+
+### tasks
+
+[BETA]
+
+
+
+Schedules commands to be executed after a delay or after specified events.
+
+**Aliases:** `task`
+
+**Usage**
+
+  ```tasks add timed <id> <delay> <command>```
+
+  ```tasks add interval <id> <startDelay> <repeatDelay> <command>```
+
+  ```tasks add event <id> <connect/death/disconnect/online/playerConnect/playerDisconnect> <repeat/once> <command>```
+
+  ```tasks del <id>```
+
+  ```tasks list```
+
+  ```tasks clear```
 
 
 ### spawnPatrol
