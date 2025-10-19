@@ -1,3 +1,5 @@
+# Updated Documentation: https://wiki.2b2t.vc/Plugins/
+
 ZenithProxy plugins allow users to add custom modules and commands.
 
 Plugins are only supported on the `java` ZenithProxy release channel (i.e. not `linux`).
