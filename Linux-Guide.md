@@ -1,3 +1,5 @@
+# Updated Documentation: https://wiki.2b2t.vc/Linux-Guide/
+
 This wiki will outline recommended tools, workflows, and tips for hosting ZenithProxy on a linux server.
 
 # Hosting Providers
