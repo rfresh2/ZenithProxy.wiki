@@ -1,3 +1,5 @@
+# Updated Documentation: https://wiki.2b2t.vc/Windows-Python-Launcher-Guide/
+
 # ZenithProxy Launcher for Windows
 
 ## Prerequisites
