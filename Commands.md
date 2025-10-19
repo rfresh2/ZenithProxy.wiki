@@ -1,3 +1,5 @@
+# Updated Documentation: https://wiki.2b2t.vc/
+
 # ZenithProxy Commands Documentation
 
 ## Command Prefixes
