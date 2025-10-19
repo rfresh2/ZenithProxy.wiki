@@ -1,3 +1,5 @@
+# Updated Documentation: https://wiki.2b2t.vc/DigitalOcean-Setup-Guide/
+
 [Create an account here ](https://m.do.co/c/f3afffef9a46)[for free $200 credit](https://m.do.co/c/3a3a226e4936)
 
 ## Create a Droplet (VPS)
