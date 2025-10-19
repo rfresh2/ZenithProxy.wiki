@@ -1,1 +1,1 @@
-Welcome to the ZenithProxy wiki!
+# New Wiki: https://wiki.2b2t.vc/
