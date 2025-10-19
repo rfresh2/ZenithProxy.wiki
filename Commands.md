@@ -1,4 +1,4 @@
-# Updated Documentation: https://wiki.2b2t.vc/
+# Updated Documentation: https://wiki.2b2t.vc/Commands
 
 # ZenithProxy Commands Documentation
 
