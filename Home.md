@@ -1,1 +1,1 @@
-# New Wiki: https://wiki.2b2t.vc/
+# New Wiki Migrated To: https://wiki.2b2t.vc/
